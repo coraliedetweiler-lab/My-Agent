@@ -1,0 +1,792 @@
+{
+  "title": "美索不达米亚印章、印记与身份识别",
+  "date": "2026-12-06",
+  "sources": [
+    {
+      "id": "S01",
+      "kind": "教材",
+      "citation": "维克多·马格林著，王树良等译：《世界设计史》第一卷，江苏凤凰美术出版社，2020。",
+      "locator": "第2章“早期文明”，第44–45页，图2.03；分章文件第4–5页。",
+      "access": "原书页面",
+      "url": "https://book.douban.com/subject/35277727/",
+      "note": "链接仅供核对版本；史料取自教师提供的中文扫描页。"
+    },
+    {
+      "id": "S02",
+      "kind": "馆藏著录",
+      "citation": "The Metropolitan Museum of Art, Cylinder seal and modern impression: bull-man combatting lion; nude hero combatting water buffalo; inscription.",
+      "locator": "藏号1999.325.4；说明末段、Artwork Details。",
+      "access": "器物著录及铭文释读",
+      "url": "https://www.metmuseum.org/art/collection/search/327600",
+      "note": "与教材图注按藏号合并。"
+    },
+    {
+      "id": "S03",
+      "kind": "研究论文",
+      "citation": "谭晶、刘昌玉：《古代两河流域滚印题材的阶段特征》，《西泠艺丛》2024年第6期，第2–11页。",
+      "locator": "知网期刊页“摘要”；未使用全文。",
+      "access": "公开摘要",
+      "url": "https://xlyc.cbpt.cnki.net/portal/journal/portal/client/paper/93ff82ef2d0c38c77cfe391bad92095f",
+      "note": "用于限定题材比较可达到的结论。"
+    },
+    {
+      "id": "S04",
+      "kind": "研究图录",
+      "citation": "Holly Pittman, in collaboration with Joan Aruz, Ancient Art in Miniature, New York: The Metropolitan Museum of Art, 1987.",
+      "locator": "书内第10–12页及图1a、1b。",
+      "access": "公开图录选页",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_in_Miniature_Ancient_Near_Eastern_Seals_from_the_Collection_of_Martin_and_Sarah_Cherkask.pdf#page=11",
+      "note": "图1a为罐口剖面示意，图1b为古代门封实物。"
+    },
+    {
+      "id": "S05",
+      "kind": "馆藏著录",
+      "citation": "The Metropolitan Museum of Art, Sealing with cylinder seal impressions.",
+      "locator": "藏号59.41.46；Artwork Details。",
+      "access": "器物著录",
+      "url": "https://www.metmuseum.org/art/collection/search/324876",
+      "note": "与S04图1b对应，是封泥实物。"
+    },
+    {
+      "id": "S06",
+      "kind": "铭文数据库",
+      "citation": "Cuneiform Digital Library Initiative, CDLI Seals 005353 (physical), P458063, 2023年修订。",
+      "locator": "Text第1–2行；Physical information、Provenance、Collections。",
+      "access": "器物著录及逐行释读",
+      "url": "https://cdli.earth/artifacts/458063",
+      "note": "出土地字段标明不确定；取铭文行和馆号。"
+    },
+    {
+      "id": "S07",
+      "kind": "馆藏著录",
+      "citation": "The Metropolitan Museum of Art, Cylinder seal and modern impression: ritual scene before a temple facade.",
+      "locator": "藏号1983.314.1；正文及Artwork Details。",
+      "access": "器物著录",
+      "url": "https://www.metmuseum.org/art/collection/search/326721",
+      "note": "晚乌鲁克时期的器形与图像。"
+    },
+    {
+      "id": "S08",
+      "kind": "馆藏著录",
+      "citation": "The Metropolitan Museum of Art, Proto-Cuneiform tablet with seal impressions: administrative account of barley distribution with cylinder seal impression of a male figure, hunting dogs, and boars.",
+      "locator": "藏号1988.433.1；正文第3–4段及Artwork Details。",
+      "access": "器物著录及文书解释",
+      "url": "https://www.metmuseum.org/art/collection/search/329081",
+      "note": "先施印后刻写；粮食分配者的具体身份为推测。"
+    },
+    {
+      "id": "S09",
+      "kind": "研究论文",
+      "citation": "马欢欢、杨建华：《西亚史前印章记录系统的发展和演变》，《考古》2018年第6期。",
+      "locator": "第71页术语定义及背痕，第72页印章分类。",
+      "access": "核读正文相关段落",
+      "url": "https://bjkg.jlu.edu.cn/__local/B/05/54/6C55DB122499961DD37FBAD679A_C3EF52F6_19BED4.pdf#page=2",
+      "note": "用于术语及比较方法。作者将滚印排除在后续个案讨论范围外。"
+    },
+    {
+      "id": "S10",
+      "kind": "研究论文",
+      "citation": "Giacomo Benati, “Re-modeling Political Economy in Early 3rd Millennium BC Mesopotamia: Patterns of Socio-Economic Organization in Archaic Ur (Tell al-Muqayyar, Iraq),” Cuneiform Digital Library Journal, 2015, no. 2.",
+      "locator": "第4.2.6节及图5，乌尔出土封泥。",
+      "access": "核读正文相关段落与图表",
+      "url": "https://cdli.earth/articles/cdlj/2015-2",
+      "note": "从反面辨认载体，再比较相同印章的使用场所。"
+    },
+    {
+      "id": "S11",
+      "kind": "研究论文",
+      "citation": "Richard L. Zettler, “Sealings as Artifacts of Institutional Administration in Ancient Mesopotamia,” Journal of Cuneiform Studies, 39(2), 1987, pp. 197–240.",
+      "locator": "第197、232–236页，图15a、15b、16及表2。",
+      "access": "核读正文相关段落与图表",
+      "url": "https://www.jstor.org/stable/1359781",
+      "note": "尼普尔伊南娜神庙第IV层的门封。按论文图号区分实物与照片。"
+    }
+  ],
+  "units": [
+    {
+      "id": "K01",
+      "title": "格斗纹圆柱印章",
+      "type": "work",
+      "attributes": "藏号1999.325.4；教材称“苏美尔圆柱印章”。",
+      "claim": "教材图注将其定为公元前2350—前2150年；馆方归入阿卡德时期，约前2250—前2150年，材料为钠长石。两列铭文指明印主。",
+      "evidence": "S01 图2.03；S02 说明末段、年代与材质字段"
+    },
+    {
+      "id": "K02",
+      "title": "Ishri-ilum",
+      "type": "person",
+      "attributes": "S02 的印主拼写；职业未载。",
+      "claim": "该名见于K01的楔形铭文，馆方将其释为印主。",
+      "evidence": "S02 说明末段"
+    },
+    {
+      "id": "K03",
+      "title": "阿达圆柱印章",
+      "type": "work",
+      "attributes": "BM 089115；CDLI P458063。",
+      "claim": "绿石圆柱印章，铭文以两行分别记人名和职业。",
+      "evidence": "S06 Text 1–2、Physical information、Collections"
+    },
+    {
+      "id": "K04",
+      "title": "阿达（Adda）",
+      "type": "person",
+      "attributes": "铭文转写 ad-da。",
+      "claim": "印文下一行 dub-sar 经数据库英译为 scribe，即书吏。",
+      "evidence": "S06 Text 1–2"
+    },
+    {
+      "id": "K05",
+      "title": "尼普尔门封泥",
+      "type": "work",
+      "attributes": "大都会艺术博物馆59.41.46，尼普尔，早王朝时期，黏土。",
+      "claim": "图录把它定为前2750—前2600年，馆方约定在前2700—前2600年。图1b可见格斗题材，未据此认定缠绳方式。与乌尔第三王朝的神庙封泥分开登记。",
+      "evidence": "S04 第12页图1b，S05 Date、Geography、Medium，比较 S11 第197页"
+    },
+    {
+      "id": "K06",
+      "title": "大麦分配泥板",
+      "type": "archive",
+      "attributes": "藏号1988.433.1；约前3100—前2900年。",
+      "claim": "泥板双面和侧缘留有不完整印痕，施印在刻写之前。馆方把文书解释为可能涉及神庙分粮。",
+      "evidence": "S08 正文第3–4段及Artwork Details"
+    },
+    {
+      "id": "K07",
+      "title": "神庙前仪式纹圆柱印章",
+      "type": "work",
+      "attributes": "藏号1983.314.1；约前3500—前3100年。",
+      "claim": "含沥青石灰岩制成；现代印记便于连贯观察走向建筑立面的队列。",
+      "evidence": "S07 正文及Artwork Details"
+    },
+    {
+      "id": "K08",
+      "title": "圆柱印章",
+      "type": "term",
+      "attributes": "cylinder seal；滚印（指器物时）。",
+      "claim": "圆柱印章在湿泥上滚动，曲面图案依次展开。动作用K10表示。马欢欢、杨建华用“滚印”指器类，本文用“圆柱印章”避免同操作混淆。",
+      "evidence": "S04 第11–12页，S07 正文，S09 第72页分类"
+    },
+    {
+      "id": "K09",
+      "title": "戳印章",
+      "type": "term",
+      "attributes": "stamp seal；以平印面施印。",
+      "claim": "按施印方式与圆柱印章区分。早期戳印章可有几何或具象纹样。本文采用“戳印章”指器物，把按压动作单列为K11。",
+      "evidence": "S09 第72页分类，S04 第10页，S01 第44页"
+    },
+    {
+      "id": "K10",
+      "title": "滚压成印",
+      "type": "procedure",
+      "attributes": "条件：印面与湿泥接触。",
+      "claim": "转动圆柱，曲面上的纹样依次转印。工序可施于封泥，也可施于泥板。",
+      "evidence": "S04 第11–12页；S07 正文"
+    },
+    {
+      "id": "K11",
+      "title": "平面按印",
+      "type": "procedure",
+      "attributes": "操作：将印面压入湿泥。",
+      "claim": "一次按压可留下反向的纹样。按印与滚压由动作区分，不能只凭图案内容判断器形。",
+      "evidence": "S01 第44页右栏，S04 第10页，S09 第72页"
+    },
+    {
+      "id": "K12",
+      "title": "系绳加泥封缄",
+      "type": "procedure",
+      "attributes": "罐口、门封的应用。",
+      "claim": "图录以罐口剖面说明布、绳、泥的位置。尼普尔另有封泥保留多根栓钉及缠绳痕迹。绳索只适用于有相应证据的实例。",
+      "evidence": "S04 第10–12页图1a，S11 第234页图16及第235页表2"
+    },
+    {
+      "id": "K13",
+      "title": "尼普尔",
+      "type": "place",
+      "attributes": "Nippur；美索不达米亚南部。",
+      "claim": "在尼普尔，早王朝门封泥和乌尔第三王朝伊南娜神庙封泥可以按地点一起检索，年代和实物编号须分别保留。",
+      "evidence": "S04 第12页图1b，S05 Geography，S11 第197页"
+    },
+    {
+      "id": "K14",
+      "title": "以印记识别身份",
+      "type": "concept",
+      "attributes": "区分标记的个人、群体与财产对象。",
+      "claim": "教材用所有权解释一类封物行为。乌尔材料还容许另一种解释，即持印人经管库房及物资。分别登记铭文所指的人、具体施印者与财物所有者，后两项需要独立证据。",
+      "evidence": "S01 第44–45页，S04 第12页，S10 第4.2.6节，S11 第235–236页"
+    },
+    {
+      "id": "K15",
+      "title": "连续纹带",
+      "type": "term",
+      "attributes": "圆柱转印后展开的构图形式。",
+      "claim": "圆周上相邻的图像随滚动接续，设计可以重复展开。",
+      "evidence": "S04 第11–12页"
+    },
+    {
+      "id": "K16",
+      "title": "格斗题材",
+      "type": "term",
+      "attributes": "图像题材；保留角色差异。",
+      "claim": "K01刻有英雄与水牛、牛人与狮子搏斗；门封泥图录也使用格斗题材这一命名。相同题材不足以识别同一枚印章。",
+      "evidence": "S02 说明；S04 第12页图1b；S03 摘要仅支持题材可延续"
+    },
+    {
+      "id": "K17",
+      "title": "封泥",
+      "type": "term",
+      "attributes": "sealing；附于闭合处的黏土。",
+      "claim": "在本专题中，封泥限于封合门或容器等闭合处的黏土。其中带印痕的封泥属于印纹块。研究者还可依据背面接触痕迹辨识被封对象。",
+      "evidence": "S04 第10–12页及图1a、1b，S09 第71页，S10 第4.2.6节，S11 第197页"
+    },
+    {
+      "id": "K18",
+      "title": "印章铭文",
+      "type": "term",
+      "attributes": "本专题限于印面上可释读的文字。",
+      "claim": "铭文可提供个人姓名，部分还记录职业。K01有馆方释读，K03有逐行转写与译文。",
+      "evidence": "S02 说明末段；S06 Text 1–2"
+    },
+    {
+      "id": "K19",
+      "title": "印纹块",
+      "type": "term",
+      "attributes": "sealing，沿用马欢欢、杨建华的用法。",
+      "claim": "凡材料上保留印章压痕的块体，可能由泥、石膏或沥青等制成。是否用于封物，还要观察背面的接触痕迹。",
+      "evidence": "S09 第71页“印章记录系统”定义段"
+    },
+    {
+      "id": "K20",
+      "title": "印纹块背面痕迹",
+      "type": "term",
+      "attributes": "亦称背痕，指与被封物或固定件接触一面的痕迹。",
+      "claim": "一面接受印章，另一面可能压在绳、栓钉或容器表面。背痕能帮助辨认被封物及固定方式。若要指认个人，仍需印面、铭文等证据。",
+      "evidence": "S09 第71页，S10 第4.2.6节及图5，S11 第197页和图15–16"
+    },
+    {
+      "id": "K21",
+      "title": "乌尔",
+      "type": "place",
+      "attributes": "Ur，Tell al-Muqayyar，今伊拉克境内。",
+      "claim": "Benati分析乌尔王陵区堆积中的封泥，样本中常见中等大小的罐和门封，还包括篮、木箱等。这里的“乌尔”指遗址。",
+      "evidence": "S10 标题、第4.2.6节与图5图注"
+    },
+    {
+      "id": "K22",
+      "title": "同一印章跨对象使用",
+      "type": "concept",
+      "attributes": "乌尔样本中的使用现象。",
+      "claim": "研究者把重复出现的印痕与背痕复原结果对照，发现同一枚印章可用于门和容器。持印人可能管理库内物资，这一解释仍需其他资料印证。",
+      "evidence": "S10 第4.2.6节及图5"
+    },
+    {
+      "id": "K23",
+      "title": "尼普尔伊南娜神庙",
+      "type": "building",
+      "attributes": "Temple of Inanna at Nippur，第IV层，乌尔第三王朝。",
+      "claim": "研究所涉门封来自神庙东院一带的废弃坑。背痕可区分多种闭合方式，无法把每件封泥配回某个房间。",
+      "evidence": "S11 第197页、第235–236页，Locus 137"
+    },
+    {
+      "id": "K24",
+      "title": "多栓搭钩门封泥",
+      "type": "work",
+      "attributes": "论文图15a、15b所示同一件实物，按图号暂命名。",
+      "claim": "背面保留数根栓钉和跨在栓上的钩所留下的痕迹。两张照片从不同方向记录同一封泥，合并计数。",
+      "evidence": "S11 第232–233页图15a、15b及图注，第235页表2"
+    },
+    {
+      "id": "K25",
+      "title": "多栓缠绳门封泥",
+      "type": "work",
+      "attributes": "论文图16所示实物，按图号暂命名。",
+      "claim": "栓钉和缠绕其上的绳索留下可辨的接触痕迹。与图15的搭钩结构对照，可以看到相似封泥下存在不同的闭合方式。",
+      "evidence": "S11 第234页图16及图注，第235页表2"
+    }
+  ],
+  "relations": [
+    {
+      "id": "R01",
+      "from": "K01",
+      "predicate": "实例属于",
+      "to": "K08",
+      "source": "S02",
+      "locator": "器物标题、类型"
+    },
+    {
+      "id": "R02",
+      "from": "K03",
+      "predicate": "实例属于",
+      "to": "K08",
+      "source": "S06",
+      "locator": "Physical information"
+    },
+    {
+      "id": "R03",
+      "from": "K07",
+      "predicate": "实例属于",
+      "to": "K08",
+      "source": "S07",
+      "locator": "器物标题、类型"
+    },
+    {
+      "id": "R04",
+      "from": "K08",
+      "predicate": "采用工序",
+      "to": "K10",
+      "source": "S04",
+      "locator": "第11–12页"
+    },
+    {
+      "id": "R05",
+      "from": "K09",
+      "predicate": "采用工序",
+      "to": "K11",
+      "source": "S01",
+      "locator": "第44页右栏"
+    },
+    {
+      "id": "R06",
+      "from": "K10",
+      "predicate": "可形成",
+      "to": "K15",
+      "source": "S04",
+      "locator": "第11–12页"
+    },
+    {
+      "id": "R07",
+      "from": "K12",
+      "predicate": "使用",
+      "to": "K17",
+      "source": "S04",
+      "locator": "第10–12页图1a"
+    },
+    {
+      "id": "R08",
+      "from": "K05",
+      "predicate": "实例属于",
+      "to": "K17",
+      "source": "S04",
+      "locator": "第12页图1b"
+    },
+    {
+      "id": "R09",
+      "from": "K05",
+      "predicate": "著录地点为",
+      "to": "K13",
+      "source": "S05",
+      "locator": "Geography"
+    },
+    {
+      "id": "R10",
+      "from": "K05",
+      "predicate": "保有工序痕迹",
+      "to": "K10",
+      "source": "S04",
+      "locator": "第12页图1b"
+    },
+    {
+      "id": "R11",
+      "from": "K06",
+      "predicate": "保有工序痕迹",
+      "to": "K10",
+      "source": "S08",
+      "locator": "正文第3段"
+    },
+    {
+      "id": "R12",
+      "from": "K01",
+      "predicate": "铭文指名",
+      "to": "K02",
+      "source": "S02",
+      "locator": "说明末段"
+    },
+    {
+      "id": "R13",
+      "from": "K03",
+      "predicate": "铭文指名",
+      "to": "K04",
+      "source": "S06",
+      "locator": "Text 1–2"
+    },
+    {
+      "id": "R14",
+      "from": "K01",
+      "predicate": "带有",
+      "to": "K18",
+      "source": "S02",
+      "locator": "说明末段"
+    },
+    {
+      "id": "R15",
+      "from": "K03",
+      "predicate": "带有",
+      "to": "K18",
+      "source": "S06",
+      "locator": "Text 1–2"
+    },
+    {
+      "id": "R16",
+      "from": "K01",
+      "predicate": "表现题材",
+      "to": "K16",
+      "source": "S02",
+      "locator": "标题及说明"
+    },
+    {
+      "id": "R17",
+      "from": "K05",
+      "predicate": "表现题材",
+      "to": "K16",
+      "source": "S04",
+      "locator": "第12页图1b"
+    },
+    {
+      "id": "R18",
+      "from": "K08",
+      "predicate": "可用于",
+      "to": "K14",
+      "source": "S07",
+      "locator": "正文首段"
+    },
+    {
+      "id": "R19",
+      "from": "K12",
+      "predicate": "可用于",
+      "to": "K14",
+      "source": "S01",
+      "locator": "第44–45页封物及印记功能；结合S04图1a"
+    },
+    {
+      "id": "R21",
+      "from": "K19",
+      "predicate": "可保留",
+      "to": "K20",
+      "source": "S09",
+      "locator": "第71页印纹块定义段"
+    },
+    {
+      "id": "R22",
+      "from": "K17",
+      "predicate": "带印时属于",
+      "to": "K19",
+      "source": "S09",
+      "locator": "第71页材料定义，范围结合S04图1b"
+    },
+    {
+      "id": "R23",
+      "from": "K22",
+      "predicate": "见于",
+      "to": "K21",
+      "source": "S10",
+      "locator": "第4.2.6节，重复印痕"
+    },
+    {
+      "id": "R24",
+      "from": "K22",
+      "predicate": "判读依据包括",
+      "to": "K20",
+      "source": "S10",
+      "locator": "第4.2.6节及图5，另需比对正面印痕"
+    },
+    {
+      "id": "R25",
+      "from": "K23",
+      "predicate": "位于",
+      "to": "K13",
+      "source": "S11",
+      "locator": "第197页第IV层遗址说明"
+    },
+    {
+      "id": "R26",
+      "from": "K24",
+      "predicate": "实例属于",
+      "to": "K17",
+      "source": "S11",
+      "locator": "第232–233页图15a、15b及第235页表2"
+    },
+    {
+      "id": "R27",
+      "from": "K24",
+      "predicate": "保留",
+      "to": "K20",
+      "source": "S11",
+      "locator": "第232–233页图15a、15b图注"
+    },
+    {
+      "id": "R28",
+      "from": "K24",
+      "predicate": "出土于",
+      "to": "K23",
+      "source": "S11",
+      "locator": "第197页，第232–235页图15–16及表2，神庙废弃坑"
+    },
+    {
+      "id": "R29",
+      "from": "K25",
+      "predicate": "实例属于",
+      "to": "K17",
+      "source": "S11",
+      "locator": "第234页图16及第235页表2"
+    },
+    {
+      "id": "R30",
+      "from": "K25",
+      "predicate": "保留",
+      "to": "K20",
+      "source": "S11",
+      "locator": "第234页图16图注"
+    },
+    {
+      "id": "R31",
+      "from": "K25",
+      "predicate": "出土于",
+      "to": "K23",
+      "source": "S11",
+      "locator": "第197页，第232–235页图15–16及表2，神庙废弃坑"
+    },
+    {
+      "id": "R32",
+      "from": "K25",
+      "predicate": "保有工序痕迹",
+      "to": "K12",
+      "source": "S11",
+      "locator": "第234页图16及第235页多栓缠绳描述"
+    },
+    {
+      "id": "R33",
+      "from": "K18",
+      "predicate": "可用于",
+      "to": "K14",
+      "source": "S06",
+      "locator": "铭文第1–2行，另见S02末段"
+    }
+  ],
+  "review": [
+    {
+      "id": "A01",
+      "target": "K01",
+      "candidate": "教材与同号馆藏记录合并",
+      "decision": "保留异文",
+      "reason": "图2.03下的1999.325.4与S02一致。分别登记称谓和年代，避免以题名差异复制对象。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A02",
+      "target": "K01 → K05",
+      "candidate": "这枚印章压制了尼普尔门封泥",
+      "decision": "剔除",
+      "reason": "两件藏品同有格斗题材；S02及S04图1b未建立配对，年代范围也相离。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A03",
+      "target": "K01 → 某个罐盖",
+      "candidate": "具体封缄对象",
+      "decision": "暂缓",
+      "reason": "S01第45页叙述印章的一般用途，缺少这枚藏品与个别罐盖的使用记录。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A04",
+      "target": "K06",
+      "candidate": "神庙分配大麦",
+      "decision": "保留不确定性",
+      "reason": "S08正文用推测措辞；泥板存有印痕、且先印后写的顺序另行记录。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A05",
+      "target": "K03",
+      "candidate": "阿达是书吏",
+      "decision": "保留",
+      "reason": "S06第1、2行分别给出名字和职业。不从图像中的人物推断职业。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A06",
+      "target": "K05",
+      "candidate": "封泥的两种年代范围",
+      "decision": "保留异文",
+      "reason": "S04图1b定前2750—前2600年；S05著录约前2700—前2600年，以藏号同一化。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A07",
+      "target": "K01",
+      "candidate": "将图2.03右侧图像视作古代封罐遗物",
+      "decision": "剔除",
+      "reason": "S01图注明称现代印记；古代封泥实例由K05提供。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A08",
+      "target": "R20（撤销）",
+      "candidate": "从“门封”直接推出K05使用绳索",
+      "decision": "撤销关系",
+      "reason": "S04图1b确认封泥用途。S11第235页列有搭钩和缠绳等多种做法，K05具体做法缺少证据。有绳痕的实例见R32。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A09",
+      "target": "K19、K17",
+      "candidate": "印纹块与封泥完全同义",
+      "decision": "区分术语",
+      "reason": "S09第71页的材料范围包括石膏与沥青。本库仅将带印的封缄黏土归入印纹块。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A10",
+      "target": "K22、K14",
+      "candidate": "同印封门和容器说明持印人拥有货物",
+      "decision": "降为待证",
+      "reason": "S10第4.2.6节提出的是管理物资的可能性，财产权需要额外证据。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A11",
+      "target": "K24",
+      "candidate": "将不同角度的图15a、15b各计一件",
+      "decision": "合并计数",
+      "reason": "S11第233页图注明确两张照片拍摄的是同一实物。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A12",
+      "target": "K05、K23",
+      "candidate": "将大都会门封泥列入神庙72件样本",
+      "decision": "排除",
+      "reason": "S05与S11第197页所列年代不同。地点相同不能代替层位和实物号。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    },
+    {
+      "id": "A13",
+      "target": "K23",
+      "candidate": "将五种闭合方式分别指派给五个房间",
+      "decision": "不建关系",
+      "reason": "S11第235页说明，门址保存状况和固定件更替均妨碍逐一配对。",
+      "reviewer": "Codex（AI）",
+      "student_review": "待复核"
+    }
+  ],
+  "readings": [
+    {
+      "source": "S09",
+      "question": "看到印纹，就能断定这块泥曾经封住物品吗？",
+      "scope": "以第71页的印纹块定义和第72页的分类为限。论文讨论的早期个案主要是戳印，供比较术语和判读方法。",
+      "points": [
+        [
+          "第71页",
+          "印章是产生印痕的器具。带有印痕的块体还可能由石膏或沥青制成。中文“封泥”在本库只指实际用于封缄的黏土。"
+        ],
+        [
+          "第71–72页",
+          "背面残迹可用于考察封物方式。区分戳印与滚印要看施印动作。"
+        ]
+      ],
+      "comparison": "将S01图2.03与S04图1b放在一起看。前者的现代印记展示曲面图案，后者有封门的实物依据。把两者都登记为古代封泥，会把今天的展示方法误算成古代使用记录。",
+      "limit": "该文明确限定研究范围。不能用其中的戳印实例断定某枚阿卡德圆柱印章封过何物。",
+      "cards": [
+        "K08",
+        "K09",
+        "K11",
+        "K17",
+        "K19",
+        "K20"
+      ],
+      "other": [
+        "S01",
+        "S04"
+      ],
+      "review": [
+        "A07",
+        "A09"
+      ]
+    },
+    {
+      "source": "S10",
+      "question": "同一图案出现在门和容器上，能证明谁拥有货物吗？",
+      "scope": "只纳入与施印和被封对象有关的乌尔材料。原文另有政治经济讨论，未整体移入本专题。",
+      "points": [
+        [
+          "第4.2.6节、图5",
+          "作者从封泥背面的接触痕迹复原被封物。样本中常见门及中型罐，也有篮和木箱。"
+        ],
+        [
+          "第4.2.6节后半段",
+          "研究者识别出同一枚印章跨门与容器使用的实例，并提出持印人可能经管库内物资。"
+        ]
+      ],
+      "comparison": "教材第44–45页从所有权说明印记的用途。乌尔材料表明，门和容器可以留下同一枚印章的印痕。若只索引图案，会遗漏空间管理与物品管理的联系。",
+      "limit": "跨对象使用是论文的观察，管理权是作者的解释。仅凭印记无法确定法律上的财物所有人，也无法指认每一次施印者。",
+      "cards": [
+        "K14",
+        "K17",
+        "K20",
+        "K21",
+        "K22"
+      ],
+      "other": [
+        "S01",
+        "S04"
+      ],
+      "review": [
+        "A10"
+      ]
+    },
+    {
+      "source": "S11",
+      "question": "门封泥能把某个印主对应到某间房吗？",
+      "scope": "选读尼普尔伊南娜神庙第IV层的门封研究。实物按图号和图注去重，样本总数只作为论文中的统计值。",
+      "points": [
+        [
+          "第197、232–234页",
+          "图15a、15b从两个角度拍摄同一件多栓搭钩封泥。图16是多栓缠绳的另一例。两件实物可对照固定方式。"
+        ],
+        [
+          "第235页表2及正文",
+          "作者从背痕复原五种闭合方式。固定件可能更换，现场保存也有限，无法由此确定五个房间。"
+        ],
+        [
+          "第235–236页",
+          "72件可能用作门封的样本中，59件的印痕归于两枚印章，分别为19件和40件。两位印主是否同时活动仍无定论。"
+        ]
+      ],
+      "comparison": "S04图1b和S05的59.41.46同样来自尼普尔，所属年代更早。K13把同一地点的材料连在一起，K05与神庙门封仍各自保留。对K05撤销“肯定系绳”的旧判断，K25才有清楚的绳痕。",
+      "limit": "两个印主与多件门封的关联，尚不能落实到一人一室。文献样本的72件没有逐一建卡。",
+      "cards": [
+        "K05",
+        "K12",
+        "K13",
+        "K14",
+        "K17",
+        "K20",
+        "K23",
+        "K24",
+        "K25"
+      ],
+      "other": [
+        "S04",
+        "S05"
+      ],
+      "review": [
+        "A08",
+        "A11",
+        "A12",
+        "A13"
+      ]
+    }
+  ]
+}
