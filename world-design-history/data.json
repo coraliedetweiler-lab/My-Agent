@@ -1,0 +1,5881 @@
+{
+  "title": "制作技术如何改变设计？——以马格林《世界设计史》为中心",
+  "date": "2026-12-08",
+  "book": "维克多·马格林《世界设计史》，教师提供的中文分章扫描本",
+  "volumes": {
+    "V1": "第一卷（第1—19章）",
+    "V2": "第二卷（第20—37章）"
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "史前时代",
+      "period": "史前",
+      "volume": 1,
+      "pages": 10,
+      "filename": "5第1章史前时代.pdf"
+    },
+    {
+      "chapter": 2,
+      "title": "早期文明",
+      "period": "前7000—前900",
+      "volume": 1,
+      "pages": 20,
+      "filename": "6第2章早期文明.pdf"
+    },
+    {
+      "chapter": 3,
+      "title": "古典时期和早期拜占庭",
+      "period": "前900—公元800",
+      "volume": 1,
+      "pages": 14,
+      "filename": "第3章 古典时期和早期拜占庭.pdf"
+    },
+    {
+      "chapter": 4,
+      "title": "中世纪欧洲和伊斯兰世界",
+      "period": "800—1200",
+      "volume": 1,
+      "pages": 20,
+      "filename": "第4章 中世纪欧洲和伊斯兰世界.pdf"
+    },
+    {
+      "chapter": 5,
+      "title": "亚洲、非洲和美洲",
+      "period": "前800—公元1200",
+      "volume": 1,
+      "pages": 19,
+      "filename": "第5章亚洲、非洲和美洲.pdf"
+    },
+    {
+      "chapter": 6,
+      "title": "欧洲文艺复兴与奥斯曼帝国",
+      "period": "1200—1750",
+      "volume": 1,
+      "pages": 44,
+      "filename": "第6章 欧洲文艺复兴与奥斯曼帝国.pdf"
+    },
+    {
+      "chapter": 7,
+      "title": "文化的交汇",
+      "period": "1200—1750",
+      "volume": 1,
+      "pages": 29,
+      "filename": "第7章文化的交汇.pdf"
+    },
+    {
+      "chapter": 8,
+      "title": "欧洲与美国的工业革命",
+      "period": "1750—1830",
+      "volume": 1,
+      "pages": 38,
+      "filename": "第8章 欧洲与美国的工业革命.pdf"
+    },
+    {
+      "chapter": 9,
+      "title": "博览会时代：英国",
+      "period": "1830—1900",
+      "volume": 1,
+      "pages": 22,
+      "filename": "第9章博览会时代：英国.pdf"
+    },
+    {
+      "chapter": 10,
+      "title": "手工艺理想与艺术运动：英国及其他地区",
+      "period": "1861—1915",
+      "volume": 1,
+      "pages": 34,
+      "filename": "第10章手工艺理想与艺术运动：英国及其他地区.pdf"
+    },
+    {
+      "chapter": 11,
+      "title": "博览会时代：英国之外的欧洲",
+      "period": "1830—1900",
+      "volume": 1,
+      "pages": 33,
+      "filename": "第11章 博览会时代：英国之外的欧洲.pdf"
+    },
+    {
+      "chapter": 12,
+      "title": "新艺术和装饰的冲动",
+      "period": "1890—1914",
+      "volume": 1,
+      "pages": 54,
+      "filename": "第12章 新艺术和装饰的冲动.pdf"
+    },
+    {
+      "chapter": 13,
+      "title": "美国",
+      "period": "1840—1900",
+      "volume": 1,
+      "pages": 63,
+      "filename": "第13章美国.pdf"
+    },
+    {
+      "chapter": 14,
+      "title": "加拿大、澳大利亚和新西兰",
+      "period": "1300—1900",
+      "volume": 1,
+      "pages": 36,
+      "filename": "第14章 加拿大、澳大利亚和新西兰.pdf"
+    },
+    {
+      "chapter": 15,
+      "title": "其他各个地区的初步工业化",
+      "period": "1750—1900",
+      "volume": 1,
+      "pages": 30,
+      "filename": "第15章其他各个地区的初步工业化.pdf"
+    },
+    {
+      "chapter": 16,
+      "title": "亚非地区及前工业化国家",
+      "period": "1750—1900",
+      "volume": 1,
+      "pages": 25,
+      "filename": "第16章亚非地区及前工业化国家.pdf"
+    },
+    {
+      "chapter": 17,
+      "title": "欧美现代设计",
+      "period": "1900—1917",
+      "volume": 1,
+      "pages": 58,
+      "filename": "第17章 欧美现代设计.pdf"
+    },
+    {
+      "chapter": 18,
+      "title": "先锋派的艺术与文学",
+      "period": "1897—1918",
+      "volume": 1,
+      "pages": 30,
+      "filename": "第18章 先锋派的艺术与文学.pdf"
+    },
+    {
+      "chapter": 19,
+      "title": "第一次世界大战",
+      "period": "1914—1918",
+      "volume": 1,
+      "pages": 12,
+      "filename": "第19章第一次世界大战.pdf"
+    },
+    {
+      "chapter": 20,
+      "title": "苏联",
+      "period": "1905—1928",
+      "volume": 2,
+      "pages": 33,
+      "filename": "第20章苏联.pdf"
+    },
+    {
+      "chapter": 21,
+      "title": "魏玛德国",
+      "period": "1918—1933",
+      "volume": 2,
+      "pages": 44,
+      "filename": "第21章魏玛德国.pdf"
+    },
+    {
+      "chapter": 22,
+      "title": "法国",
+      "period": "1918—1939",
+      "volume": 2,
+      "pages": 34,
+      "filename": "第22章法国.pdf"
+    },
+    {
+      "chapter": 23,
+      "title": "英国",
+      "period": "1918—1939",
+      "volume": 2,
+      "pages": 38,
+      "filename": "第23章英国.pdf"
+    },
+    {
+      "chapter": 24,
+      "title": "西欧与南欧",
+      "period": "1900—1939",
+      "volume": 2,
+      "pages": 72,
+      "filename": "第24章西欧与南欧.pdf"
+    },
+    {
+      "chapter": 25,
+      "title": "中欧和东欧",
+      "period": "1900—1939",
+      "volume": 2,
+      "pages": 70,
+      "filename": "第25章中欧和东欧.pdf"
+    },
+    {
+      "chapter": 26,
+      "title": "斯堪的纳维亚",
+      "period": "1917—1945",
+      "volume": 2,
+      "pages": 32,
+      "filename": "第26章 斯堪的纳维亚.pdf"
+    },
+    {
+      "chapter": 27,
+      "title": "意大利、德国、苏联和葡萄牙",
+      "period": "1922—1940",
+      "volume": 2,
+      "pages": 70,
+      "filename": "第27章意大利、德国、苏联和葡萄牙.pdf"
+    },
+    {
+      "chapter": 28,
+      "title": "美国",
+      "period": "1917—1941",
+      "volume": 2,
+      "pages": 98,
+      "filename": "第28章美国.pdf"
+    },
+    {
+      "chapter": 29,
+      "title": "拉丁美洲：古巴、墨西哥和巴西",
+      "period": "1900—1939",
+      "volume": 2,
+      "pages": 64,
+      "filename": "第29章 拉丁美洲：古巴、墨西哥和巴西.pdf"
+    },
+    {
+      "chapter": 30,
+      "title": "拉丁美洲：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭",
+      "period": "1900—1939",
+      "volume": 2,
+      "pages": 43,
+      "filename": "第30章 拉丁美洲：智利、阿根廷.pdf"
+    },
+    {
+      "chapter": 31,
+      "title": "英联邦国家：加拿大、澳大利亚和新西兰",
+      "period": "1900—1939",
+      "volume": 2,
+      "pages": 71,
+      "filename": "第31章英联邦国家：加拿大、澳大利亚和新西兰.pdf"
+    },
+    {
+      "chapter": 32,
+      "title": "近东及中东地区",
+      "period": "1900—1939",
+      "volume": 2,
+      "pages": 79,
+      "filename": "第32章 近东及中东地区.pdf"
+    },
+    {
+      "chapter": 33,
+      "title": "非洲",
+      "period": "1900—1945",
+      "volume": 2,
+      "pages": 46,
+      "filename": "第33章非洲.pdf"
+    },
+    {
+      "chapter": 34,
+      "title": "亚洲：印度、缅甸及其他地区",
+      "period": "1900—1945",
+      "volume": 2,
+      "pages": 29,
+      "filename": "第34章 亚洲：印度、缅甸及其他地区.pdf"
+    },
+    {
+      "chapter": 35,
+      "title": "亚洲：中国和暹罗",
+      "period": "1900—1939",
+      "volume": 2,
+      "pages": 31,
+      "filename": "第35章亚洲：中国和暹罗.pdf"
+    },
+    {
+      "chapter": 36,
+      "title": "亚洲：日本",
+      "period": "1900—1937",
+      "volume": 2,
+      "pages": 50,
+      "filename": "第36章亚洲：日本.pdf"
+    },
+    {
+      "chapter": 37,
+      "title": "二战时期",
+      "period": "1939—1945",
+      "volume": 2,
+      "pages": 78,
+      "filename": "第37章二战时期.pdf"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "source": "V1",
+      "chapter": 1,
+      "pdf_page": 8,
+      "print_page": 38,
+      "keyword": "绳子按压",
+      "field": "器物与装饰",
+      "title": "陶罐的形状与表面",
+      "note": "陶罐要能盛放物品，表面的绳纹则来自按压。器形与装饰可以分别追问。"
+    },
+    {
+      "id": "C02",
+      "source": "V1",
+      "chapter": 2,
+      "pdf_page": 5,
+      "print_page": 45,
+      "keyword": "圆柱体",
+      "field": "器物与装饰",
+      "title": "圆柱印章与泥面印痕",
+      "note": "图2.03将印章与现代印记并列。印记让读者看到圆柱在黏土上留下的完整图案。图注和馆方所记藏号相同，文化归属与年代起点不同，具体差异见 M1 和 A06。"
+    },
+    {
+      "id": "C03",
+      "source": "V1",
+      "chapter": 3,
+      "pdf_page": 8,
+      "print_page": 68,
+      "keyword": "批量生产小件器物",
+      "field": "器物与装饰",
+      "title": "罗马小件器物的批量制作",
+      "note": "教材把模具的作用同时放到金属和陶瓷生产中讨论。共用成形原理并不要求成品属于同一种材料。"
+    },
+    {
+      "id": "C04",
+      "source": "V1",
+      "chapter": 4,
+      "pdf_page": 12,
+      "print_page": 86,
+      "keyword": "统一字母样式",
+      "field": "文字与出版",
+      "title": "手抄本中的字母规范",
+      "note": "抄写员为了更快、更流畅地书写，需要保持字形一致。规范字形的需求在手工抄写中已经出现。"
+    },
+    {
+      "id": "C46",
+      "source": "V1",
+      "chapter": 5,
+      "pdf_page": 3,
+      "print_page": 97,
+      "keyword": "眉毛",
+      "field": "器物与装饰",
+      "title": "成批制作与手工细节可以并存",
+      "note": "图5.01下方写到，工人把陶制部件组合起来，再补出眉毛等细节。批量制作有统一的环节，也给单件处理留下空间。"
+    },
+    {
+      "id": "C47",
+      "source": "V1",
+      "chapter": 5,
+      "pdf_page": 3,
+      "print_page": 97,
+      "keyword": "景德镇",
+      "field": "器物与装饰",
+      "title": "青花瓷先绘还是先烧",
+      "note": "教材在同一段中依次列出在瓷器上绘制蓝色纹饰、上釉、烧窑。把次序保留下来，便于与第7章的颜料来源相对照。"
+    },
+    {
+      "id": "C05",
+      "source": "V1",
+      "chapter": 5,
+      "pdf_page": 7,
+      "print_page": 101,
+      "keyword": "字模可以重复使用",
+      "field": "文字与出版",
+      "title": "毕昇的胶泥活字",
+      "note": "一字一印把排版单位缩小到单字，可以根据文稿重排。教材在同页说明了王祯的木活字和检字安排。"
+    },
+    {
+      "id": "C48",
+      "source": "V1",
+      "chapter": 5,
+      "pdf_page": 7,
+      "print_page": 101,
+      "keyword": "雕版印刷并没有",
+      "field": "文字与出版",
+      "title": "印刷普及后书法仍在继续",
+      "note": "教材把雕版印刷与书法放在同页讨论。张旭的草书提醒读者，技术传播与手写艺术的延续可以同时发生。"
+    },
+    {
+      "id": "C06",
+      "source": "V1",
+      "chapter": 6,
+      "pdf_page": 16,
+      "print_page": 130,
+      "keyword": "抄写员常用",
+      "field": "文字与出版",
+      "title": "古腾堡的字模和字形",
+      "note": "古腾堡把耐用活字、均匀压印和油墨放在一起考虑。他选择了抄写员惯用的紧凑字形，工序改变后手写样式仍有影响。"
+    },
+    {
+      "id": "C49",
+      "source": "V1",
+      "chapter": 6,
+      "pdf_page": 17,
+      "print_page": 131,
+      "keyword": "42行",
+      "field": "文字与出版",
+      "title": "活字之外还须决定栏宽与留白",
+      "note": "教材写到《圣经》的双栏、每栏42行和栏边留白。字模的制造和版面的安排分开记录，不能仅从印刷设备推断所有书的版式。"
+    },
+    {
+      "id": "C07",
+      "source": "V1",
+      "chapter": 7,
+      "pdf_page": 10,
+      "print_page": 168,
+      "keyword": "瓜拉尼",
+      "field": "文字与出版",
+      "title": "巴拉圭印刷工场的两种版",
+      "note": "瓜拉尼人建立的印刷工场同时使用木刻活字和雕版，书籍文字与装饰插图可以在同一工场完成。"
+    },
+    {
+      "id": "C50",
+      "source": "V1",
+      "chapter": 7,
+      "pdf_page": 20,
+      "print_page": 178,
+      "keyword": "蓝色颜料",
+      "field": "器物与装饰",
+      "title": "颜料来源与制造地点分开记录",
+      "note": "第7章第178页既提到景德镇是瓷器产地，也说青花瓷所用的蓝色颜料多来自波斯。两项概述都不足以单独认定图7.16青花碗的窑口或该碗颜料的产地。"
+    },
+    {
+      "id": "C51",
+      "source": "V1",
+      "chapter": 8,
+      "pdf_page": 9,
+      "print_page": 197,
+      "keyword": "商品品种",
+      "field": "工业产品",
+      "title": "一把茶壶可以有几种外观",
+      "note": "博尔顿在茶壶等器具上调换部件和装饰，面向不同品位的顾客。与第17章电水壶比较时，保留两者不同的生产条件。"
+    },
+    {
+      "id": "C52",
+      "source": "V1",
+      "chapter": 8,
+      "pdf_page": 9,
+      "print_page": 197,
+      "keyword": "浮雕装饰",
+      "field": "器物与装饰",
+      "title": "装饰和器身分开成形",
+      "note": "威治伍德的白色浮雕先在模中单独制成，再与器身黏合。产品分工在同一件器物的不同部位上也能观察到。"
+    },
+    {
+      "id": "C53",
+      "source": "V1",
+      "chapter": 8,
+      "pdf_page": 10,
+      "print_page": 198,
+      "keyword": "装饰性瓮",
+      "field": "器物与装饰",
+      "title": "谁为陶器提供模型",
+      "note": "罗伯特和詹姆斯·亚当参与制作模型。威治伍德把他们的新古典主义审美用于瓮和碗。造型构思、制模和陶器生产涉及不同分工。"
+    },
+    {
+      "id": "C08",
+      "source": "V1",
+      "chapter": 8,
+      "pdf_page": 19,
+      "print_page": 207,
+      "keyword": "排字过程",
+      "field": "文字与出版",
+      "title": "报纸印刷中的速度差",
+      "note": "《泰晤士报》订购蒸汽印刷机后，机械化集中在压印环节。教材特别指出，排字在这段时期仍靠手工。"
+    },
+    {
+      "id": "C54",
+      "source": "V1",
+      "chapter": 8,
+      "pdf_page": 19,
+      "print_page": 207,
+      "keyword": "曲面金属铅版",
+      "field": "文字与出版",
+      "title": "铅版为何要弯成曲面",
+      "note": "柯珀以活字版面翻制曲面铅版，将版包在圆筒上。这里改变的是压印环节，教材同页仍指出排字的手工性质。"
+    },
+    {
+      "id": "C10",
+      "source": "V1",
+      "chapter": 9,
+      "pdf_page": 2,
+      "print_page": 228,
+      "keyword": "水晶宫",
+      "field": "建筑与环境",
+      "title": "展馆的材料",
+      "note": "教材以伦敦水晶宫引出博览会，点出钢铁和玻璃的使用。这里仅按本页记录材料。"
+    },
+    {
+      "id": "C09",
+      "source": "V1",
+      "chapter": 9,
+      "pdf_page": 7,
+      "print_page": 233,
+      "keyword": "Daydreamer",
+      "field": "家具与空间",
+      "title": "纸浆从小盒到座椅",
+      "note": "“空想家”扶手椅把小纸盒等产品所用的纸浆模压转到大型家具上。变化涉及材料的适用尺度。"
+    },
+    {
+      "id": "C55",
+      "source": "V1",
+      "chapter": 10,
+      "pdf_page": 5,
+      "print_page": 253,
+      "keyword": "红屋",
+      "field": "建筑与环境",
+      "title": "红屋与壁纸的合作关系",
+      "note": "韦伯为莫里斯设计红屋，采用朴素红砖。两人后来又在壁纸《格子》中分别处理主体纹样和小鸟，合作的任务随对象改变。"
+    },
+    {
+      "id": "C11",
+      "source": "V1",
+      "chapter": 10,
+      "pdf_page": 7,
+      "print_page": 255,
+      "keyword": "Trellis",
+      "field": "纺织与图案",
+      "title": "莫里斯与韦伯的壁纸分工",
+      "note": "《格子》将花枝缠绕在格架上。植物和小鸟出自不同参与者，图案的共同完成可分开著录。"
+    },
+    {
+      "id": "C12",
+      "source": "V1",
+      "chapter": 10,
+      "pdf_page": 8,
+      "print_page": 256,
+      "keyword": "杰弗里公司",
+      "field": "纺织与图案",
+      "title": "设计与印制分开",
+      "note": "教材在上页末交代莫里斯的壁纸图纸，本页接着写杰弗里公司承担印制。这里登记系列层面的分工。"
+    },
+    {
+      "id": "C56",
+      "source": "V1",
+      "chapter": 10,
+      "pdf_page": 16,
+      "print_page": 264,
+      "keyword": "艺术与手工艺展览协会",
+      "field": "纺织与图案",
+      "title": "手工艺理想如何走出工作室",
+      "note": "展览协会组织公开展览与讲座传播手工艺复兴的理想。首任主席克兰的工作涉及书籍、壁纸和织物。"
+    },
+    {
+      "id": "C13",
+      "source": "V1",
+      "chapter": 11,
+      "pdf_page": 8,
+      "print_page": 290,
+      "keyword": "海报的字体",
+      "field": "商业与传播",
+      "title": "石印海报中的字图分工",
+      "note": "有些石印企业在图像完成后才补字，绘图者需预想后续文字区域。这是教材描述的常见做法。"
+    },
+    {
+      "id": "C57",
+      "source": "V1",
+      "chapter": 11,
+      "pdf_page": 14,
+      "print_page": 296,
+      "keyword": "MichaelThonet",
+      "field": "家具与空间",
+      "title": "弯出曲线与切出曲线",
+      "note": "教材把索耐特的早期试验写成木材弯曲对板材切割的一种替代选择。这里只记录成形办法，不与后来的胶合板工艺混用。"
+    },
+    {
+      "id": "C58",
+      "source": "V1",
+      "chapter": 11,
+      "pdf_page": 15,
+      "print_page": 297,
+      "keyword": "独立构件",
+      "field": "家具与空间",
+      "title": "构件数量和运输方式",
+      "note": "本页把早期试验中独立构件的减少与生产成本联系起来，也解释拆件运输和异地组装为何适合出口。此处数字不能套在下一页的14号椅上。"
+    },
+    {
+      "id": "C59",
+      "source": "V1",
+      "chapter": 11,
+      "pdf_page": 16,
+      "print_page": 298,
+      "keyword": "第14号椅",
+      "field": "家具与空间",
+      "title": "少量构件如何支持多种椅型",
+      "note": "教材先用1859年目录解释互换构件与不同样式的关系，再列出第14号椅的弯木构件。这里分别登记系列策略和具体型号。"
+    },
+    {
+      "id": "C60",
+      "source": "V1",
+      "chapter": 12,
+      "pdf_page": 2,
+      "print_page": 318,
+      "keyword": "ArtNouveau",
+      "field": "建筑与环境",
+      "title": "一个运动为何容纳多种外观",
+      "note": "马格林把“新艺术”作为多种革新活动的共同名称，并指出它们并未形成统一的风格。书中还提到巴黎店名对称呼传播的作用。"
+    },
+    {
+      "id": "C14",
+      "source": "V1",
+      "chapter": 12,
+      "pdf_page": 14,
+      "print_page": 330,
+      "keyword": "分层玻璃",
+      "field": "器物与装饰",
+      "title": "玻璃层次如何形成色彩",
+      "note": "葛莱把不同颜色的玻璃分层叠放后切割，利用切面显露不同色层。花瓶和灯罩都能看到这种处理。"
+    },
+    {
+      "id": "C61",
+      "source": "V1",
+      "chapter": 12,
+      "pdf_page": 14,
+      "print_page": 330,
+      "keyword": "南锡学派",
+      "field": "器物与装饰",
+      "title": "植物形象怎样进入玻璃设计",
+      "note": "葛莱在南锡设计师中起引领作用。他把对植物、花和昆虫的观察转为装饰图像，又通过玻璃分层和切割取得色彩层次。"
+    },
+    {
+      "id": "C15",
+      "source": "V1",
+      "chapter": 13,
+      "pdf_page": 33,
+      "print_page": 403,
+      "keyword": "换档键",
+      "field": "工业产品",
+      "title": "一个按键如何兼顾大小写",
+      "note": "教材比较肖尔斯打字机的早期与后续型号。后者用换档键选择打印杆上的大小写字符，改变了打字操作。"
+    },
+    {
+      "id": "C16",
+      "source": "V1",
+      "chapter": 14,
+      "pdf_page": 10,
+      "print_page": 444,
+      "keyword": "套色平版印刷",
+      "field": "商业与传播",
+      "title": "加拿大宽幅广告海报",
+      "note": "教材描述当地常见的宽幅海报如何使用套色平版印刷，画面中嵌入商品图像。"
+    },
+    {
+      "id": "C17",
+      "source": "V1",
+      "chapter": 15,
+      "pdf_page": 5,
+      "print_page": 475,
+      "keyword": "锌版蚀刻",
+      "field": "商业与传播",
+      "title": "波萨达如何更换制版媒介",
+      "note": "教材串起波萨达使用石版、木刻和锌版的经历。后期的锌版蚀刻适应了他快速作画的需要。"
+    },
+    {
+      "id": "C18",
+      "source": "V1",
+      "chapter": 16,
+      "pdf_page": 11,
+      "print_page": 511,
+      "keyword": "孟加拉活字",
+      "field": "文字与出版",
+      "title": "一本语法书里的两种文字",
+      "note": "《孟加拉语语法》主要以英语写成，同时用孟加拉文活字呈现当地文字。记录具体字种，避免把语言和字模合并。"
+    },
+    {
+      "id": "C62",
+      "source": "V1",
+      "chapter": 17,
+      "pdf_page": 11,
+      "print_page": 537,
+      "keyword": "制造联盟成立",
+      "field": "工业产品",
+      "title": "设计师与工业生产者的合作",
+      "note": "穆特修斯参与领导德意志制造联盟的创建。书中将提高产品品质列为联合艺术家和工业人士的目标，对其实际成效仍须看具体产品。"
+    },
+    {
+      "id": "C63",
+      "source": "V1",
+      "chapter": 17,
+      "pdf_page": 13,
+      "print_page": 539,
+      "keyword": "最早加入",
+      "field": "工业产品",
+      "title": "贝伦斯的两个工作场合",
+      "note": "贝伦斯是联盟早期成员，也受聘统筹AEG的设计。联盟身份与公司的职务各有出处，不能把公司所有产品归于联盟委托。"
+    },
+    {
+      "id": "C19",
+      "source": "V1",
+      "chapter": 17,
+      "pdf_page": 14,
+      "print_page": 540,
+      "keyword": "三种基本形状",
+      "field": "工业产品",
+      "title": "三种壶身如何构成系列",
+      "note": "贝伦斯将三种基本壶身同金属、肌理、把手和底座组合。教材对表面锻痕由手工还是机器制成保留了两种可能。"
+    },
+    {
+      "id": "C20",
+      "source": "V1",
+      "chapter": 17,
+      "pdf_page": 14,
+      "print_page": 540,
+      "keyword": "钢结构框架",
+      "field": "建筑与环境",
+      "title": "涡轮机工厂的结构与窗",
+      "note": "同一位设计师在工业建筑中与工程师合作。钢结构、石料和玻璃窗的组合构成厂房立面。"
+    },
+    {
+      "id": "C64",
+      "source": "V1",
+      "chapter": 17,
+      "pdf_page": 16,
+      "print_page": 542,
+      "keyword": "类型化",
+      "field": "工业产品",
+      "title": "1914年的分歧落在哪里",
+      "note": "穆特修斯试图凭借类型化形成较稳定的品位。凡·德·维尔德担心普遍规则会限制个人创作。两种立场分别登记，不能把其中一方当作全体结论。"
+    },
+    {
+      "id": "C21",
+      "source": "V1",
+      "chapter": 18,
+      "pdf_page": 19,
+      "print_page": 603,
+      "keyword": "橡皮图章",
+      "field": "文字与出版",
+      "title": "一本诗集可否同时手写和复制",
+      "note": "图18.17相邻正文把手写、橡皮图章与模板复制放在同一诗集里。读者能在同一本书中看到多种印写痕迹。"
+    },
+    {
+      "id": "C22",
+      "source": "V1",
+      "chapter": 19,
+      "pdf_page": 7,
+      "print_page": 621,
+      "keyword": "高速印刷",
+      "field": "商业与传播",
+      "title": "同一种印刷条件与多种载体",
+      "note": "高速印刷用于制作海报、报纸和明信片等印刷品。这里记录传播载体，不据此推算读者接受效果。"
+    },
+    {
+      "id": "C65",
+      "source": "V2",
+      "chapter": 20,
+      "pdf_page": 10,
+      "print_page": 28,
+      "keyword": "构成主义运动",
+      "field": "商业与传播",
+      "title": "罗德琴科的工艺车间经历",
+      "note": "教材先介绍他协助恢复和开设工艺车间，随后指出他是构成主义的重要人物。工艺组织与图像创作分列，保留时间顺序。"
+    },
+    {
+      "id": "C23",
+      "source": "V2",
+      "chapter": 20,
+      "pdf_page": 25,
+      "print_page": 43,
+      "keyword": "蒙太奇照片",
+      "field": "文字与出版",
+      "title": "《关于它》的摄影封面和内页",
+      "note": "罗德琴科把剪下的照片片段与人物照片组合。摄影封面与书内蒙太奇分别著录。"
+    },
+    {
+      "id": "C66",
+      "source": "V2",
+      "chapter": 20,
+      "pdf_page": 25,
+      "print_page": 43,
+      "keyword": "左派艺术",
+      "field": "文字与出版",
+      "title": "同一人怎样跨越书籍和期刊",
+      "note": "马雅科夫斯基任《左派艺术》主编，罗德琴科负责艺术设计。两人也出现在诗集《关于它》中，角色分别是诗人和设计者。"
+    },
+    {
+      "id": "C67",
+      "source": "V2",
+      "chapter": 21,
+      "pdf_page": 8,
+      "print_page": 60,
+      "keyword": "杜斯伯格",
+      "field": "文字与出版",
+      "title": "同一人的多个先锋身份",
+      "note": "凡·杜斯伯格参与德国构成派，也在《机械》表明达达立场。杂志上的立场与加入具体地方团体须分别核对。"
+    },
+    {
+      "id": "C68",
+      "source": "V2",
+      "chapter": 21,
+      "pdf_page": 10,
+      "print_page": 62,
+      "keyword": "魏玛包豪斯",
+      "field": "建筑与环境",
+      "title": "学校怎样组织设计教学",
+      "note": "格罗皮乌斯活跃于制造联盟，同时主持魏玛包豪斯。教学安排把艺术家与手工艺人置于同一个工作室。"
+    },
+    {
+      "id": "C69",
+      "source": "V2",
+      "chapter": 21,
+      "pdf_page": 13,
+      "print_page": 65,
+      "keyword": "结合艺术与技术",
+      "field": "建筑与环境",
+      "title": "一次展览如何检验教学理念",
+      "note": "格罗皮乌斯在展览上阐述艺术与技术结合的想法。教材用霍恩街住宅举例，说明实验住宅怎样容纳工作室的家具和设备。"
+    },
+    {
+      "id": "C24",
+      "source": "V2",
+      "chapter": 21,
+      "pdf_page": 19,
+      "print_page": 71,
+      "keyword": "MarcelBreuer",
+      "field": "家具与空间",
+      "title": "钢管框架与可替换的椅面",
+      "note": "第71页正文将瓦西里椅的初始设计放在1925年。框架为镀镍钢管，织物椅面与靠背后来换用皮革。布劳耶虽掌管包豪斯家具工作室，教材明确说这把椅子在别处创作。另见第72页图21.17和馆藏 M2。"
+    },
+    {
+      "id": "C70",
+      "source": "V2",
+      "chapter": 21,
+      "pdf_page": 19,
+      "print_page": 71,
+      "keyword": "金属工作室",
+      "field": "工业产品",
+      "title": "把学校分解为实际工作室",
+      "note": "布鲁尔掌管家具工作室，莫霍利·纳吉管理金属工作室，斯托尔兹协助穆赫管理纺织工作室。分工决定应到哪里找各类作品的证据。"
+    },
+    {
+      "id": "C71",
+      "source": "V2",
+      "chapter": 21,
+      "pdf_page": 20,
+      "print_page": 72,
+      "keyword": "Kandem",
+      "field": "工业产品",
+      "title": "支架的转动如何改变照明",
+      "note": "图21.18标出1928年与布兰德的名字。Kandem 床头灯在灯罩和底座之间设可转动支架，使用者可以调整照射角度。馆藏 M7 补充共同署名。此灯与第36章所述台灯分开登记。"
+    },
+    {
+      "id": "C25",
+      "source": "V2",
+      "chapter": 22,
+      "pdf_page": 9,
+      "print_page": 105,
+      "keyword": "标准元素",
+      "field": "建筑与环境",
+      "title": "新精神馆与住宅单元",
+      "note": "教材把勒·柯布西耶的展馆同标准构件、成批供应住宅的构想并置。展出方案与实际推广规模分开记录。"
+    },
+    {
+      "id": "C72",
+      "source": "V2",
+      "chapter": 22,
+      "pdf_page": 9,
+      "print_page": 105,
+      "keyword": "穆特修斯",
+      "field": "家具与空间",
+      "title": "新精神馆中为何出现弯木家具",
+      "note": "教材把勒·柯布西耶对于理想家具形式的看法与1914年穆特修斯的立场相比较。这里只登记作者指出的相近之处。"
+    },
+    {
+      "id": "C26",
+      "source": "V2",
+      "chapter": 23,
+      "pdf_page": 11,
+      "print_page": 143,
+      "keyword": "MarcelBreuer",
+      "field": "建筑与环境",
+      "title": "伦敦朗街公寓与室内安排",
+      "note": "本页同时给出布鲁尔的英文名和朗街公寓的室内细节。公寓采用钢筋混凝土，住户的储物需求由内嵌家具等设施承担。"
+    },
+    {
+      "id": "C27",
+      "source": "V2",
+      "chapter": 23,
+      "pdf_page": 12,
+      "print_page": 144,
+      "keyword": "Isokon",
+      "field": "家具与空间",
+      "title": "躺椅的模型与成品",
+      "note": "图23.05标明马塞尔·布鲁尔的 Isokon 躺椅。正文把铝制模型和后来采用的胶合板框架分开，软垫另计。"
+    },
+    {
+      "id": "C28",
+      "source": "V2",
+      "chapter": 23,
+      "pdf_page": 12,
+      "print_page": 144,
+      "keyword": "阿尔托",
+      "field": "家具与空间",
+      "title": "委托人希望参考谁的设计",
+      "note": "普里查德委托布鲁尔设计躺椅时提及阿尔托的实验家具。委托时的参照意向不能证明具体构件被直接照搬。"
+    },
+    {
+      "id": "C73",
+      "source": "V2",
+      "chapter": 23,
+      "pdf_page": 13,
+      "print_page": 145,
+      "keyword": "Finmar",
+      "field": "家具与空间",
+      "title": "阿尔托的家具如何进入英国",
+      "note": "芬玛承担销售工作。教材举出公共建筑和住宅两类去处，指出价格竞争力。经销、使用场所和设计分别登记。"
+    },
+    {
+      "id": "C74",
+      "source": "V2",
+      "chapter": 24,
+      "pdf_page": 7,
+      "print_page": 177,
+      "keyword": "DeStijl",
+      "field": "建筑与环境",
+      "title": "风格派的共同语言",
+      "note": "凡·杜斯伯格发起风格派。1918年的宣言把共同的形式语言作为目标，不能由此给每件早期作品补上同样的设计动机。"
+    },
+    {
+      "id": "C75",
+      "source": "V2",
+      "chapter": 24,
+      "pdf_page": 8,
+      "print_page": 178,
+      "keyword": "红蓝椅",
+      "field": "家具与空间",
+      "title": "红蓝椅的结构早于著名配色",
+      "note": "教材将1918年的结构和1923年的原色与黑色配色分开叙述，还明确指出里特维德持续改样，没有将这款椅子的生产标准化。M5 所说的标准尺寸指市售木料，不能据此认定工坊已经量产。"
+    },
+    {
+      "id": "C76",
+      "source": "V2",
+      "chapter": 24,
+      "pdf_page": 8,
+      "print_page": 178,
+      "keyword": "施罗德住宅",
+      "field": "建筑与环境",
+      "title": "二楼的房间如何重新划分",
+      "note": "里特维德与施罗德夫人合作设计住宅。书中特别指出二楼活动隔板由施罗德引入，面向的是房间布置的变化。"
+    },
+    {
+      "id": "C29",
+      "source": "V2",
+      "chapter": 24,
+      "pdf_page": 9,
+      "print_page": 179,
+      "keyword": "部件标准化",
+      "field": "工业产品",
+      "title": "标准部件与多款吊灯",
+      "note": "吉斯本的 Giso 灯采用标准化部件，从而可以生产不同类型的灯。图24.05是广告海报，灯具结构取自正文。"
+    },
+    {
+      "id": "C77",
+      "source": "V2",
+      "chapter": 24,
+      "pdf_page": 9,
+      "print_page": 179,
+      "keyword": "风格派的影响",
+      "field": "工业产品",
+      "title": "同一盏灯的两类解释",
+      "note": "马格林将吉斯本的吊灯放在风格派与功能主义的语境中。造型观念与生产中使用标准化部件各有作用。"
+    },
+    {
+      "id": "C78",
+      "source": "V2",
+      "chapter": 24,
+      "pdf_page": 11,
+      "print_page": 181,
+      "keyword": "Krat",
+      "field": "家具与空间",
+      "title": "谁来完成家具的最后一步",
+      "note": "Krat系列以低价木板制作模块化部件。拆件运输后由顾客组装，制作流程延伸到购买之后。"
+    },
+    {
+      "id": "C30",
+      "source": "V2",
+      "chapter": 25,
+      "pdf_page": 7,
+      "print_page": 249,
+      "keyword": "最小住宅",
+      "field": "家具与空间",
+      "title": "住宅观念如何进入家具设计",
+      "note": "马格林将泰格的住宅主张同捷克斯洛伐克的钢管家具设计联系起来。影响关系只按作者的论述范围记录。"
+    },
+    {
+      "id": "C31",
+      "source": "V2",
+      "chapter": 26,
+      "pdf_page": 14,
+      "print_page": 326,
+      "keyword": "Cesca",
+      "field": "家具与空间",
+      "title": "沿用框架后改了什么",
+      "note": "马格林明确写到 F-17 沿用 Cesca 椅的基本框架。蒙西-卡斯调整座面、靠背，保留木扶手。"
+    },
+    {
+      "id": "C32",
+      "source": "V2",
+      "chapter": 26,
+      "pdf_page": 20,
+      "print_page": 332,
+      "keyword": "Wassily",
+      "field": "家具与空间",
+      "title": "阿尔托与瓦西里椅",
+      "note": "教材描述阿尔托喜欢布鲁尔的瓦西里椅和管状嵌套桌。偏好与具体技术转移分别判断。"
+    },
+    {
+      "id": "C33",
+      "source": "V2",
+      "chapter": 26,
+      "pdf_page": 21,
+      "print_page": 333,
+      "keyword": "三腿堆叠凳",
+      "field": "家具与空间",
+      "title": "木材如何承担支撑",
+      "note": "三腿堆叠凳用弯曲的L形桦木腿承托圆形座面。疗养院的椅子另用模压胶合板。书中还介绍了以弯曲层压木替代弹性钢管的悬臂试验。"
+    },
+    {
+      "id": "C79",
+      "source": "V2",
+      "chapter": 26,
+      "pdf_page": 22,
+      "print_page": 334,
+      "keyword": "阿尔泰克公司",
+      "field": "家具与空间",
+      "title": "分销公司还有哪些工作",
+      "note": "书中说明 Finmar 在英国进口和销售家具。阿尔泰克另有家具、玻璃和纺织品销售业务，并在画廊组织展览。L04 使用的 Heal’s 销售资料限于这家零售商。"
+    },
+    {
+      "id": "C34",
+      "source": "V2",
+      "chapter": 27,
+      "pdf_page": 20,
+      "print_page": 364,
+      "keyword": "单人公寓",
+      "field": "家具与空间",
+      "title": "隔板如何组织小空间",
+      "note": "阿比尼的单人公寓展示用水平与垂直隔板和柱子组织储物、书桌和床，另有带靠垫的钢管椅。"
+    },
+    {
+      "id": "C35",
+      "source": "V2",
+      "chapter": 28,
+      "pdf_page": 9,
+      "print_page": 423,
+      "keyword": "大众市场",
+      "field": "家具与空间",
+      "title": "“航线”椅的两种生产尺度",
+      "note": "韦伯尝试用结构安排降低运输开销。迪斯尼工作室的一批订单有明确数量，教材仍指出量产遇到了困难。"
+    },
+    {
+      "id": "C36",
+      "source": "V2",
+      "chapter": 29,
+      "pdf_page": 28,
+      "print_page": 540,
+      "keyword": "Posada",
+      "field": "商业与传播",
+      "title": "波萨达为何再度出现",
+      "note": "第15章侧重波萨达本人的制版实践。第29章写迪亚斯·德·莱昂重新关注他，提供不同章节之间的人物线索。"
+    },
+    {
+      "id": "C37",
+      "source": "V2",
+      "chapter": 29,
+      "pdf_page": 29,
+      "print_page": 541,
+      "keyword": "小银铃",
+      "field": "文字与出版",
+      "title": "木刻统筹一本童书",
+      "note": "《小银铃》从封面、段首字母到插图都用木刻，工艺选择在书的不同部位重复出现。"
+    },
+    {
+      "id": "C38",
+      "source": "V2",
+      "chapter": 30,
+      "pdf_page": 20,
+      "print_page": 596,
+      "keyword": "ButterflyChair",
+      "field": "家具与空间",
+      "title": "蝴蝶椅如何更换承托材料",
+      "note": "BKF 椅的早期铁框上悬挂皮革。随着制造范围扩大，较便宜的帆布在这一部位替代皮革。"
+    },
+    {
+      "id": "C39",
+      "source": "V2",
+      "chapter": 31,
+      "pdf_page": 3,
+      "print_page": 623,
+      "keyword": "模压胶合板",
+      "field": "家具与空间",
+      "title": "公共机构采购的现代家具",
+      "note": "教材将加拿大早期现代家具与学校、医院等机构联系起来。另举多伦多企业为医疗场所制造金属家具的案例。"
+    },
+    {
+      "id": "C40",
+      "source": "V2",
+      "chapter": 32,
+      "pdf_page": 3,
+      "print_page": 695,
+      "keyword": "设计部门",
+      "field": "纺织与图案",
+      "title": "地毯图样与织造分属不同岗位",
+      "note": "东方地毯制造有限公司集中多道工序。设计部门调整面向欧洲顾客的样式，当地女工在织机上完成生产。"
+    },
+    {
+      "id": "C41",
+      "source": "V2",
+      "chapter": 33,
+      "pdf_page": 26,
+      "print_page": 798,
+      "keyword": "可供选择的字体",
+      "field": "文字与出版",
+      "title": "印刷资源怎样限制版面选择",
+      "note": "马格林概括某些出版条件时提到字体供应和纸张质量。此处保留其概述的范围，不据此概括非洲全部出版物。"
+    },
+    {
+      "id": "C42",
+      "source": "V2",
+      "chapter": 34,
+      "pdf_page": 15,
+      "print_page": 833,
+      "keyword": "石印插画",
+      "field": "文字与出版",
+      "title": "《现代评论》的插画换版",
+      "note": "教材在同一刊物上先后提到石印和网版。两种工艺的先后顺序限于该刊的插画。"
+    },
+    {
+      "id": "C43",
+      "source": "V2",
+      "chapter": 35,
+      "pdf_page": 10,
+      "print_page": 858,
+      "keyword": "手工填彩",
+      "field": "商业与传播",
+      "title": "月份牌的原稿与印制",
+      "note": "周慕桥以墨线勾边后手工填彩，最终用石印呈现。原稿制作和成品复制各自保留工序。"
+    },
+    {
+      "id": "C80",
+      "source": "V2",
+      "chapter": 35,
+      "pdf_page": 21,
+      "print_page": 869,
+      "keyword": "鲁迅所倡导",
+      "field": "商业与传播",
+      "title": "木刻怎样进入公共传播",
+      "note": "鲁迅收藏国外版画，出版木刻集，并借助展览和工作室推广木刻。与墨西哥的木刻书籍共享技法检索词，各自的传播渠道另查。"
+    },
+    {
+      "id": "C81",
+      "source": "V2",
+      "chapter": 36,
+      "pdf_page": 7,
+      "print_page": 887,
+      "keyword": "陶特将竹子",
+      "field": "工业产品",
+      "title": "德国工作室的灯具如何在日本被参照",
+      "note": "教材说陶特在日本设计的一架台灯参照了1924年包豪斯金属工作室的台灯。该页点明两位共同设计者，英文姓名由馆藏 M6 核对为 Wilhelm Wagenfeld 和 Carl Jakob Jucker。与图21.18的 Kandem 床头灯分开登记。"
+    },
+    {
+      "id": "C82",
+      "source": "V2",
+      "chapter": 36,
+      "pdf_page": 9,
+      "print_page": 889,
+      "keyword": "YamawakiIwao",
+      "field": "商业与传播",
+      "title": "摄影蒙太奇的另一个题材",
+      "note": "图36.01把《德绍包豪斯的结束》标为蒙太奇照片。与《关于它》共享技法，两幅作品之间的直接借鉴缺少材料。"
+    },
+    {
+      "id": "C83",
+      "source": "V2",
+      "chapter": 36,
+      "pdf_page": 18,
+      "print_page": 898,
+      "keyword": "轮转凹版印刷",
+      "field": "文字与出版",
+      "title": "金属圆柱在印刷中承担什么工作",
+      "note": "书中说明轮转凹版把图像凹刻在金属圆柱上。与第8章曲面铅版包在筒上的做法对照，圆柱在两种印刷中的工作面有别。"
+    },
+    {
+      "id": "C44",
+      "source": "V2",
+      "chapter": 36,
+      "pdf_page": 22,
+      "print_page": 902,
+      "keyword": "彩色木版画",
+      "field": "文字与出版",
+      "title": "恩地孝四郎如何统筹书页",
+      "note": "恩地孝四郎关注文字与插画的关系，同时选择字体和纸张，另有彩色木版画创作。无需推定他每本书都采用木版。"
+    },
+    {
+      "id": "C45",
+      "source": "V2",
+      "chapter": 37,
+      "pdf_page": 22,
+      "print_page": 952,
+      "keyword": "最少的材料",
+      "field": "家具与空间",
+      "title": "英国经济实用型家具的生产约束",
+      "note": "设计者将节约材料和简化制造作为约束。手册所列家具可成套购买，也可单件使用，不能把系列理解成必须整套选用。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "W001",
+      "name": "史前陶罐",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W002",
+      "name": "烹饪与贮存",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W003",
+      "name": "绳压装饰",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W004",
+      "name": "绳纹",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W005",
+      "name": "图2.03圆柱印章",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "1999.325.4",
+        "格斗纹圆柱印章"
+      ]
+    },
+    {
+      "id": "W006",
+      "name": "黏土压印",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W007",
+      "name": "重复的浮雕印痕",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W008",
+      "name": "圆柱体",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W009",
+      "name": "罗马金属小器物",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W010",
+      "name": "模具成形",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W011",
+      "name": "罗马陶瓷小器物",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W012",
+      "name": "小件器物批量生产",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W013",
+      "name": "泥金手抄本",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W014",
+      "name": "手工抄写",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W015",
+      "name": "字形统一",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W016",
+      "name": "提高抄写效率",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W017",
+      "name": "毕昇",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W018",
+      "name": "胶泥活字",
+      "type": "term",
+      "role": "排印材料",
+      "aliases": []
+    },
+    {
+      "id": "W019",
+      "name": "活字排印",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W020",
+      "name": "单字重排",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W021",
+      "name": "王祯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W022",
+      "name": "木活字",
+      "type": "term",
+      "role": "排印材料",
+      "aliases": []
+    },
+    {
+      "id": "W023",
+      "name": "古腾堡",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W024",
+      "name": "Textura字体",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W025",
+      "name": "金属字模制作",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W026",
+      "name": "巴拉圭瓜拉尼印刷工场",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W027",
+      "name": "雕版印刷",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W028",
+      "name": "插图书籍",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W029",
+      "name": "《泰晤士报》",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W030",
+      "name": "蒸汽动力印刷",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W031",
+      "name": "提高印刷速度",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W032",
+      "name": "手工排字",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W033",
+      "name": "H.菲茨·库克",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W034",
+      "name": "“空想家”扶手椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W035",
+      "name": "纸浆模压",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W036",
+      "name": "小纸盒",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W037",
+      "name": "伦敦水晶宫",
+      "type": "building",
+      "role": "建筑",
+      "aliases": []
+    },
+    {
+      "id": "W038",
+      "name": "玻璃",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W039",
+      "name": "钢铁",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W040",
+      "name": "威廉·莫里斯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W041",
+      "name": "《格子》壁纸",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W042",
+      "name": "菲利普·韦伯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W043",
+      "name": "植物纹样",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W044",
+      "name": "莫里斯壁纸",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W045",
+      "name": "杰弗里公司",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W046",
+      "name": "法国商业石印海报",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W047",
+      "name": "石版印刷",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W048",
+      "name": "后期补字",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W049",
+      "name": "预留文字空间",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W050",
+      "name": "葛莱（Émile Gallé）",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W051",
+      "name": "分层玻璃切割",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W052",
+      "name": "多色层次",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W053",
+      "name": "玻璃花瓶",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W054",
+      "name": "玻璃灯罩",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W055",
+      "name": "肖尔斯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W056",
+      "name": "肖尔斯打字机",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W057",
+      "name": "换档键",
+      "type": "term",
+      "role": "部件",
+      "aliases": []
+    },
+    {
+      "id": "W058",
+      "name": "大小写切换",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W059",
+      "name": "加拿大宽幅广告海报",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W060",
+      "name": "套色平版印刷",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W061",
+      "name": "商品图像",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W062",
+      "name": "广告海报",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W063",
+      "name": "波萨达",
+      "type": "person",
+      "role": "人物",
+      "aliases": [
+        "José Guadalupe Posada"
+      ]
+    },
+    {
+      "id": "W064",
+      "name": "木刻",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W065",
+      "name": "锌版蚀刻",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W066",
+      "name": "快速绘制图像",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W067",
+      "name": "哈尔海德",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W068",
+      "name": "《孟加拉语语法》",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W069",
+      "name": "孟加拉文活字",
+      "type": "term",
+      "role": "排印材料",
+      "aliases": []
+    },
+    {
+      "id": "W070",
+      "name": "彼得·贝伦斯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W071",
+      "name": "AEG电水壶系列",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "贝伦斯电水壶"
+      ]
+    },
+    {
+      "id": "W072",
+      "name": "圆形、八边形与椭圆形壶身",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W073",
+      "name": "部件组合",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W074",
+      "name": "产品系列变化",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W075",
+      "name": "AEG涡轮机工厂",
+      "type": "building",
+      "role": "建筑",
+      "aliases": []
+    },
+    {
+      "id": "W076",
+      "name": "卡尔·伯恩哈德",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W077",
+      "name": "钢结构框架",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W078",
+      "name": "《世界各地》（World Backwards）",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W079",
+      "name": "橡皮图章印制",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W080",
+      "name": "模板复制",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W081",
+      "name": "高速印刷",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W082",
+      "name": "海报",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W083",
+      "name": "报纸",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W084",
+      "name": "明信片",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W085",
+      "name": "罗德琴科",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W086",
+      "name": "《关于它》",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W087",
+      "name": "照片蒙太奇",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W088",
+      "name": "摄影封面",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W089",
+      "name": "马塞尔·布鲁尔",
+      "type": "person",
+      "role": "人物",
+      "aliases": [
+        "Marcel Breuer",
+        "马塞尔·布劳耶",
+        "布鲁尔",
+        "布劳耶"
+      ]
+    },
+    {
+      "id": "W090",
+      "name": "瓦西里椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "Wassily",
+        "B3"
+      ]
+    },
+    {
+      "id": "W091",
+      "name": "钢管框架",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W092",
+      "name": "织物",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W093",
+      "name": "皮革",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W094",
+      "name": "包豪斯家具工作室",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W095",
+      "name": "勒·柯布西耶",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W096",
+      "name": "新精神馆",
+      "type": "building",
+      "role": "建筑",
+      "aliases": []
+    },
+    {
+      "id": "W097",
+      "name": "标准构件组合",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W098",
+      "name": "住宅批量生产",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W099",
+      "name": "朗街公寓",
+      "type": "building",
+      "role": "建筑",
+      "aliases": []
+    },
+    {
+      "id": "W100",
+      "name": "钢筋混凝土",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W101",
+      "name": "内嵌式家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W102",
+      "name": "威尔斯·科茨",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W103",
+      "name": "Isokon斜躺长椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "Long Chair",
+        "Isokon躺椅",
+        "Chaise Longue"
+      ]
+    },
+    {
+      "id": "W104",
+      "name": "铝",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W105",
+      "name": "胶合板",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W106",
+      "name": "填充软垫",
+      "type": "term",
+      "role": "部件",
+      "aliases": []
+    },
+    {
+      "id": "W107",
+      "name": "杰克·普里查德",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W108",
+      "name": "阿尔瓦·阿尔托",
+      "type": "person",
+      "role": "人物",
+      "aliases": [
+        "Alvar Aalto",
+        "阿尔瓦·奥托",
+        "阿尔托",
+        "奥托"
+      ]
+    },
+    {
+      "id": "W109",
+      "name": "W.H.吉斯本",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W110",
+      "name": "Giso灯系列",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "Giso灯"
+      ]
+    },
+    {
+      "id": "W111",
+      "name": "部件标准化",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W112",
+      "name": "卡雷尔·泰格",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W113",
+      "name": "《最小住宅》",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W114",
+      "name": "捷克斯洛伐克钢管家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W115",
+      "name": "拉迪斯拉夫·扎克",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W116",
+      "name": "Cesca椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "切斯卡椅"
+      ]
+    },
+    {
+      "id": "W117",
+      "name": "赫曼·蒙西-卡斯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W118",
+      "name": "F-17扶手椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W119",
+      "name": "布鲁尔管状嵌套桌",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W120",
+      "name": "三腿堆叠凳",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W121",
+      "name": "L形桦木腿",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W122",
+      "name": "木材弯曲",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W123",
+      "name": "拜米欧疗养院座椅",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W124",
+      "name": "疗养院悬臂扶手椅试作",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W125",
+      "name": "弯曲层压桦木",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W126",
+      "name": "弹性钢管",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W127",
+      "name": "弗兰克·阿比尼",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W128",
+      "name": "“单人公寓”展室",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W129",
+      "name": "水平与垂直隔板",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W130",
+      "name": "悬臂钢管椅",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W131",
+      "name": "克姆·韦伯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W132",
+      "name": "“航线”座椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W133",
+      "name": "悬臂座位",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W134",
+      "name": "迪斯尼工作室",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W135",
+      "name": "迪亚斯·德·莱昂",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W136",
+      "name": "《小银铃》",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W137",
+      "name": "木刻段首字母",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W138",
+      "name": "南方集团",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W139",
+      "name": "BKF蝴蝶椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "Butterfly Chair",
+        "BKF"
+      ]
+    },
+    {
+      "id": "W140",
+      "name": "铁框",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W141",
+      "name": "帆布",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W142",
+      "name": "加拿大早期现代家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W143",
+      "name": "学校与医院的公共空间",
+      "type": "term",
+      "role": "使用场景",
+      "aliases": []
+    },
+    {
+      "id": "W144",
+      "name": "多伦多金属工艺公司",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W145",
+      "name": "医疗场所金属家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W146",
+      "name": "钢管",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W147",
+      "name": "东方地毯制造有限公司",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W148",
+      "name": "地毯织造",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W149",
+      "name": "东方地毯公司设计部门",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W150",
+      "name": "地毯纹样",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W151",
+      "name": "进口字体",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W152",
+      "name": "字体选择",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W153",
+      "name": "非洲部分出版物",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W154",
+      "name": "拉玛南达·查特吉",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W155",
+      "name": "《现代评论》（印度）",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W156",
+      "name": "网版印刷",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W157",
+      "name": "周慕桥",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W158",
+      "name": "周慕桥月份牌",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W159",
+      "name": "手工填彩",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W160",
+      "name": "恩地孝四郎",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W161",
+      "name": "纸张选择",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W162",
+      "name": "彩色木版画",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W163",
+      "name": "英国经济实用型家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W164",
+      "name": "节约材料",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W165",
+      "name": "简化制造",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W166",
+      "name": "成套与单件使用",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W167",
+      "name": "秦代陶俑",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W168",
+      "name": "陶制模块组装",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W169",
+      "name": "手工补绘细节",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W170",
+      "name": "个体差异",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W171",
+      "name": "中国青花瓷",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W172",
+      "name": "釉下绘饰",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W173",
+      "name": "上釉",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W174",
+      "name": "烧窑",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W175",
+      "name": "景德镇",
+      "type": "place",
+      "role": "地点",
+      "aliases": []
+    },
+    {
+      "id": "W176",
+      "name": "书法传统",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W177",
+      "name": "张旭",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W178",
+      "name": "草书",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W179",
+      "name": "古腾堡四十二行《圣经》",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W180",
+      "name": "双栏与栏边留白",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W181",
+      "name": "彼得·舍弗",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W182",
+      "name": "青花蓝色颜料",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W183",
+      "name": "波斯",
+      "type": "place",
+      "role": "地点",
+      "aliases": []
+    },
+    {
+      "id": "W184",
+      "name": "马修·博尔顿",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W185",
+      "name": "博尔顿茶壶",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W186",
+      "name": "约书亚·威治伍德",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W187",
+      "name": "伊特鲁里亚工厂",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W188",
+      "name": "威治伍德装饰陶器",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W189",
+      "name": "白色浮雕装饰",
+      "type": "term",
+      "role": "部件",
+      "aliases": []
+    },
+    {
+      "id": "W190",
+      "name": "黏合",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W191",
+      "name": "罗伯特·亚当",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W192",
+      "name": "詹姆斯·亚当",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W193",
+      "name": "新古典主义",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W194",
+      "name": "威廉·柯珀",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W195",
+      "name": "曲面金属铅版",
+      "type": "term",
+      "role": "部件",
+      "aliases": []
+    },
+    {
+      "id": "W196",
+      "name": "印刷圆筒",
+      "type": "term",
+      "role": "部件",
+      "aliases": []
+    },
+    {
+      "id": "W197",
+      "name": "艺术与手工艺运动",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W198",
+      "name": "红屋",
+      "type": "building",
+      "role": "建筑",
+      "aliases": []
+    },
+    {
+      "id": "W199",
+      "name": "红砖",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W200",
+      "name": "瓦尔特·克兰",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W201",
+      "name": "艺术与手工艺展览协会",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W202",
+      "name": "手工艺复兴",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W203",
+      "name": "壁纸",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W204",
+      "name": "纺织品",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W205",
+      "name": "迈克尔·索耐特",
+      "type": "person",
+      "role": "人物",
+      "aliases": [
+        "Michael Thonet",
+        "迈克尔·托内特",
+        "托内特"
+      ]
+    },
+    {
+      "id": "W206",
+      "name": "板材切割",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W207",
+      "name": "索耐特兄弟公司",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W208",
+      "name": "索耐特曲木椅",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W209",
+      "name": "拆件运输",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W210",
+      "name": "目的地组装",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W211",
+      "name": "减少独立构件",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W212",
+      "name": "索耐特14号椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W213",
+      "name": "互换构件组合",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W214",
+      "name": "希格弗里德·宾",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W215",
+      "name": "新艺术运动",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W216",
+      "name": "更新装饰艺术",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W217",
+      "name": "南锡学派",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W218",
+      "name": "赫尔曼·穆特修斯",
+      "type": "person",
+      "role": "人物",
+      "aliases": [
+        "Hermann Muthesius"
+      ]
+    },
+    {
+      "id": "W219",
+      "name": "德意志制造联盟",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": [
+        "Deutscher Werkbund",
+        "德国制造联盟",
+        "德意志工艺联盟"
+      ]
+    },
+    {
+      "id": "W220",
+      "name": "艺术家与工业界合作",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W221",
+      "name": "改善工业产品品质",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W222",
+      "name": "德国通用电力公司（AEG）",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W223",
+      "name": "工业设计实例",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W224",
+      "name": "1914年制造联盟论争",
+      "type": "event",
+      "role": "事件",
+      "aliases": []
+    },
+    {
+      "id": "W225",
+      "name": "亨利·凡·德·维尔德",
+      "type": "person",
+      "role": "人物",
+      "aliases": [
+        "Henry van de Velde"
+      ]
+    },
+    {
+      "id": "W226",
+      "name": "设计类型化",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W227",
+      "name": "艺术家创作自主",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W228",
+      "name": "俄国构成主义",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W229",
+      "name": "工艺车间重建",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W230",
+      "name": "马雅科夫斯基",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W231",
+      "name": "《左派艺术》",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W232",
+      "name": "特奥·凡·杜斯伯格",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W233",
+      "name": "德国构成派",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W234",
+      "name": "《机械》（Mecano）",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W235",
+      "name": "达达主义",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W236",
+      "name": "沃尔特·格罗皮乌斯",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W237",
+      "name": "包豪斯",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": [
+        "Bauhaus"
+      ]
+    },
+    {
+      "id": "W238",
+      "name": "形式导师与工艺导师共同教学",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W239",
+      "name": "艺术与技术结合",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W240",
+      "name": "乔格·穆赫",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W241",
+      "name": "霍恩街住宅",
+      "type": "building",
+      "role": "建筑",
+      "aliases": []
+    },
+    {
+      "id": "W242",
+      "name": "包豪斯工作室家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W243",
+      "name": "包豪斯金属工作室",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W244",
+      "name": "包豪斯纺织工作室",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W245",
+      "name": "莫霍利·纳吉",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W246",
+      "name": "根塔·斯托尔兹",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W247",
+      "name": "玛丽安·布兰德",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W248",
+      "name": "Kandem床头灯",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "康登台灯",
+        "Kandem Bedside Table Lamp",
+        "191.1958"
+      ]
+    },
+    {
+      "id": "W249",
+      "name": "康汀·马修公司",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W250",
+      "name": "可旋转支架",
+      "type": "term",
+      "role": "部件",
+      "aliases": []
+    },
+    {
+      "id": "W251",
+      "name": "改变照射角度",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W252",
+      "name": "维也纳弯木家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W253",
+      "name": "英式俱乐部座椅",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W254",
+      "name": "阿尔托木制家具",
+      "type": "term",
+      "role": "器物或出版品类别",
+      "aliases": []
+    },
+    {
+      "id": "W255",
+      "name": "芬玛（Finmar）",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": []
+    },
+    {
+      "id": "W256",
+      "name": "公共建筑室内",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W257",
+      "name": "风格派",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": [
+        "De Stijl"
+      ]
+    },
+    {
+      "id": "W258",
+      "name": "皮特·蒙德里安",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W259",
+      "name": "风格派第一份宣言",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W260",
+      "name": "通用形式语言",
+      "type": "concept",
+      "role": "观念或生产条件",
+      "aliases": []
+    },
+    {
+      "id": "W261",
+      "name": "里特维德",
+      "type": "person",
+      "role": "人物",
+      "aliases": [
+        "Gerrit Rietveld",
+        "里特费尔德",
+        "里特维尔德"
+      ]
+    },
+    {
+      "id": "W262",
+      "name": "红蓝椅",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "Red Blue Chair",
+        "487.1953"
+      ]
+    },
+    {
+      "id": "W263",
+      "name": "直木支撑",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W264",
+      "name": "木板",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    },
+    {
+      "id": "W265",
+      "name": "原色与黑色配色",
+      "type": "term",
+      "role": "形式或结构",
+      "aliases": []
+    },
+    {
+      "id": "W266",
+      "name": "施罗德住宅",
+      "type": "building",
+      "role": "建筑",
+      "aliases": []
+    },
+    {
+      "id": "W267",
+      "name": "特鲁斯·施罗德",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W268",
+      "name": "二楼活动隔板",
+      "type": "term",
+      "role": "部件",
+      "aliases": []
+    },
+    {
+      "id": "W269",
+      "name": "重新划分房间",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W270",
+      "name": "荷兰功能主义",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W271",
+      "name": "Krat家具系列",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W272",
+      "name": "阿尔泰克（Artek）",
+      "type": "institution",
+      "role": "机构或团体",
+      "aliases": [
+        "阿尔泰克",
+        "Artek"
+      ]
+    },
+    {
+      "id": "W273",
+      "name": "展览策划",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W274",
+      "name": "鲁迅",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W275",
+      "name": "中国新兴版画运动",
+      "type": "culture",
+      "role": "运动或设计传统",
+      "aliases": []
+    },
+    {
+      "id": "W276",
+      "name": "1928年国外木刻集",
+      "type": "publication",
+      "role": "出版物",
+      "aliases": []
+    },
+    {
+      "id": "W277",
+      "name": "布鲁诺·陶特",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W278",
+      "name": "陶特在日台灯",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W279",
+      "name": "1924年包豪斯台灯",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": [
+        "包豪斯金属工作室台灯",
+        "490.1953"
+      ]
+    },
+    {
+      "id": "W280",
+      "name": "Yamawaki Iwao",
+      "type": "person",
+      "role": "人物",
+      "aliases": []
+    },
+    {
+      "id": "W281",
+      "name": "《德绍包豪斯的结束》",
+      "type": "work",
+      "role": "作品或系列",
+      "aliases": []
+    },
+    {
+      "id": "W282",
+      "name": "轮转凹版印刷",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W283",
+      "name": "凹刻图像",
+      "type": "procedure",
+      "role": "工序或操作",
+      "aliases": []
+    },
+    {
+      "id": "W284",
+      "name": "金属",
+      "type": "term",
+      "role": "材料",
+      "aliases": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "E001",
+      "from": "W001",
+      "predicate": "用于",
+      "to": "W002",
+      "case": "C01"
+    },
+    {
+      "id": "E002",
+      "from": "W001",
+      "predicate": "采用工序",
+      "to": "W003",
+      "case": "C01"
+    },
+    {
+      "id": "E003",
+      "from": "W003",
+      "predicate": "形成",
+      "to": "W004",
+      "case": "C01"
+    },
+    {
+      "id": "E004",
+      "from": "W005",
+      "predicate": "采用工序",
+      "to": "W006",
+      "case": "C02"
+    },
+    {
+      "id": "E005",
+      "from": "W006",
+      "predicate": "形成",
+      "to": "W007",
+      "case": "C02"
+    },
+    {
+      "id": "E006",
+      "from": "W005",
+      "predicate": "采用形态",
+      "to": "W008",
+      "case": "C02"
+    },
+    {
+      "id": "E007",
+      "from": "W009",
+      "predicate": "采用工序",
+      "to": "W010",
+      "case": "C03"
+    },
+    {
+      "id": "E008",
+      "from": "W011",
+      "predicate": "采用工序",
+      "to": "W010",
+      "case": "C03"
+    },
+    {
+      "id": "E009",
+      "from": "W010",
+      "predicate": "支持",
+      "to": "W012",
+      "case": "C03"
+    },
+    {
+      "id": "E010",
+      "from": "W013",
+      "predicate": "采用工序",
+      "to": "W014",
+      "case": "C04"
+    },
+    {
+      "id": "E011",
+      "from": "W014",
+      "predicate": "要求",
+      "to": "W015",
+      "case": "C04"
+    },
+    {
+      "id": "E012",
+      "from": "W015",
+      "predicate": "有助于",
+      "to": "W016",
+      "case": "C04"
+    },
+    {
+      "id": "E013",
+      "from": "W017",
+      "predicate": "研制",
+      "to": "W018",
+      "case": "C05"
+    },
+    {
+      "id": "E014",
+      "from": "W018",
+      "predicate": "用于",
+      "to": "W019",
+      "case": "C05"
+    },
+    {
+      "id": "E015",
+      "from": "W018",
+      "predicate": "支持",
+      "to": "W020",
+      "case": "C05"
+    },
+    {
+      "id": "E016",
+      "from": "W021",
+      "predicate": "研制",
+      "to": "W022",
+      "case": "C05"
+    },
+    {
+      "id": "E017",
+      "from": "W022",
+      "predicate": "用于",
+      "to": "W019",
+      "case": "C05"
+    },
+    {
+      "id": "E018",
+      "from": "W023",
+      "predicate": "采用工序",
+      "to": "W019",
+      "case": "C06"
+    },
+    {
+      "id": "E019",
+      "from": "W023",
+      "predicate": "选用",
+      "to": "W024",
+      "case": "C06"
+    },
+    {
+      "id": "E020",
+      "from": "W024",
+      "predicate": "见于",
+      "to": "W014",
+      "case": "C06"
+    },
+    {
+      "id": "E021",
+      "from": "W023",
+      "predicate": "采用工序",
+      "to": "W025",
+      "case": "C06"
+    },
+    {
+      "id": "E022",
+      "from": "W026",
+      "predicate": "使用",
+      "to": "W022",
+      "case": "C07"
+    },
+    {
+      "id": "E023",
+      "from": "W026",
+      "predicate": "采用工序",
+      "to": "W027",
+      "case": "C07"
+    },
+    {
+      "id": "E024",
+      "from": "W026",
+      "predicate": "制作",
+      "to": "W028",
+      "case": "C07"
+    },
+    {
+      "id": "E025",
+      "from": "W029",
+      "predicate": "采用工序",
+      "to": "W030",
+      "case": "C08"
+    },
+    {
+      "id": "E026",
+      "from": "W030",
+      "predicate": "有助于",
+      "to": "W031",
+      "case": "C08"
+    },
+    {
+      "id": "E027",
+      "from": "W029",
+      "predicate": "当时仍需",
+      "to": "W032",
+      "case": "C08"
+    },
+    {
+      "id": "E028",
+      "from": "W033",
+      "predicate": "设计",
+      "to": "W034",
+      "case": "C09"
+    },
+    {
+      "id": "E029",
+      "from": "W034",
+      "predicate": "采用工序",
+      "to": "W035",
+      "case": "C09"
+    },
+    {
+      "id": "E030",
+      "from": "W035",
+      "predicate": "属于",
+      "to": "W010",
+      "case": "C09"
+    },
+    {
+      "id": "E031",
+      "from": "W035",
+      "predicate": "亦用于",
+      "to": "W036",
+      "case": "C09"
+    },
+    {
+      "id": "E032",
+      "from": "W037",
+      "predicate": "使用材料",
+      "to": "W038",
+      "case": "C10"
+    },
+    {
+      "id": "E033",
+      "from": "W037",
+      "predicate": "使用材料",
+      "to": "W039",
+      "case": "C10"
+    },
+    {
+      "id": "E034",
+      "from": "W040",
+      "predicate": "设计",
+      "to": "W041",
+      "case": "C11"
+    },
+    {
+      "id": "E035",
+      "from": "W042",
+      "predicate": "绘制其中的小鸟",
+      "to": "W041",
+      "case": "C11"
+    },
+    {
+      "id": "E036",
+      "from": "W041",
+      "predicate": "采用纹样",
+      "to": "W043",
+      "case": "C11"
+    },
+    {
+      "id": "E037",
+      "from": "W040",
+      "predicate": "设计",
+      "to": "W044",
+      "case": "C12"
+    },
+    {
+      "id": "E038",
+      "from": "W045",
+      "predicate": "印制",
+      "to": "W044",
+      "case": "C12"
+    },
+    {
+      "id": "E039",
+      "from": "W041",
+      "predicate": "属于",
+      "to": "W044",
+      "case": "C12"
+    },
+    {
+      "id": "E040",
+      "from": "W046",
+      "predicate": "采用工序",
+      "to": "W047",
+      "case": "C13"
+    },
+    {
+      "id": "E041",
+      "from": "W046",
+      "predicate": "常见工序",
+      "to": "W048",
+      "case": "C13"
+    },
+    {
+      "id": "E042",
+      "from": "W048",
+      "predicate": "可能要求",
+      "to": "W049",
+      "case": "C13"
+    },
+    {
+      "id": "E043",
+      "from": "W050",
+      "predicate": "采用工序",
+      "to": "W051",
+      "case": "C14"
+    },
+    {
+      "id": "E044",
+      "from": "W051",
+      "predicate": "使用材料",
+      "to": "W038",
+      "case": "C14"
+    },
+    {
+      "id": "E045",
+      "from": "W051",
+      "predicate": "形成",
+      "to": "W052",
+      "case": "C14"
+    },
+    {
+      "id": "E046",
+      "from": "W051",
+      "predicate": "用于",
+      "to": "W053",
+      "case": "C14"
+    },
+    {
+      "id": "E047",
+      "from": "W051",
+      "predicate": "用于",
+      "to": "W054",
+      "case": "C14"
+    },
+    {
+      "id": "E048",
+      "from": "W055",
+      "predicate": "设计",
+      "to": "W056",
+      "case": "C15"
+    },
+    {
+      "id": "E049",
+      "from": "W056",
+      "predicate": "后续型号采用",
+      "to": "W057",
+      "case": "C15"
+    },
+    {
+      "id": "E050",
+      "from": "W057",
+      "predicate": "用于",
+      "to": "W058",
+      "case": "C15"
+    },
+    {
+      "id": "E051",
+      "from": "W059",
+      "predicate": "采用工序",
+      "to": "W060",
+      "case": "C16"
+    },
+    {
+      "id": "E052",
+      "from": "W059",
+      "predicate": "包含",
+      "to": "W061",
+      "case": "C16"
+    },
+    {
+      "id": "E053",
+      "from": "W059",
+      "predicate": "属于",
+      "to": "W062",
+      "case": "C16"
+    },
+    {
+      "id": "E054",
+      "from": "W063",
+      "predicate": "采用工序",
+      "to": "W047",
+      "case": "C17"
+    },
+    {
+      "id": "E055",
+      "from": "W063",
+      "predicate": "采用工序",
+      "to": "W064",
+      "case": "C17"
+    },
+    {
+      "id": "E056",
+      "from": "W063",
+      "predicate": "采用工序",
+      "to": "W065",
+      "case": "C17"
+    },
+    {
+      "id": "E057",
+      "from": "W065",
+      "predicate": "有助于",
+      "to": "W066",
+      "case": "C17"
+    },
+    {
+      "id": "E058",
+      "from": "W067",
+      "predicate": "撰写",
+      "to": "W068",
+      "case": "C18"
+    },
+    {
+      "id": "E059",
+      "from": "W068",
+      "predicate": "使用",
+      "to": "W069",
+      "case": "C18"
+    },
+    {
+      "id": "E060",
+      "from": "W069",
+      "predicate": "用于",
+      "to": "W019",
+      "case": "C18"
+    },
+    {
+      "id": "E061",
+      "from": "W070",
+      "predicate": "设计",
+      "to": "W071",
+      "case": "C19"
+    },
+    {
+      "id": "E062",
+      "from": "W071",
+      "predicate": "采用形态",
+      "to": "W072",
+      "case": "C19"
+    },
+    {
+      "id": "E063",
+      "from": "W071",
+      "predicate": "采用方法",
+      "to": "W073",
+      "case": "C19"
+    },
+    {
+      "id": "E064",
+      "from": "W073",
+      "predicate": "支持",
+      "to": "W074",
+      "case": "C19"
+    },
+    {
+      "id": "E065",
+      "from": "W070",
+      "predicate": "参与设计",
+      "to": "W075",
+      "case": "C20"
+    },
+    {
+      "id": "E066",
+      "from": "W076",
+      "predicate": "参与设计",
+      "to": "W075",
+      "case": "C20"
+    },
+    {
+      "id": "E067",
+      "from": "W075",
+      "predicate": "使用材料",
+      "to": "W038",
+      "case": "C20"
+    },
+    {
+      "id": "E068",
+      "from": "W075",
+      "predicate": "采用结构",
+      "to": "W077",
+      "case": "C20"
+    },
+    {
+      "id": "E069",
+      "from": "W078",
+      "predicate": "采用工序",
+      "to": "W014",
+      "case": "C21"
+    },
+    {
+      "id": "E070",
+      "from": "W078",
+      "predicate": "采用工序",
+      "to": "W079",
+      "case": "C21"
+    },
+    {
+      "id": "E071",
+      "from": "W078",
+      "predicate": "采用工序",
+      "to": "W080",
+      "case": "C21"
+    },
+    {
+      "id": "E072",
+      "from": "W081",
+      "predicate": "用于",
+      "to": "W082",
+      "case": "C22"
+    },
+    {
+      "id": "E073",
+      "from": "W081",
+      "predicate": "用于",
+      "to": "W083",
+      "case": "C22"
+    },
+    {
+      "id": "E074",
+      "from": "W081",
+      "predicate": "用于",
+      "to": "W084",
+      "case": "C22"
+    },
+    {
+      "id": "E075",
+      "from": "W085",
+      "predicate": "设计封面",
+      "to": "W086",
+      "case": "C23"
+    },
+    {
+      "id": "E076",
+      "from": "W086",
+      "predicate": "采用工序",
+      "to": "W087",
+      "case": "C23"
+    },
+    {
+      "id": "E077",
+      "from": "W086",
+      "predicate": "采用形式",
+      "to": "W088",
+      "case": "C23"
+    },
+    {
+      "id": "E078",
+      "from": "W089",
+      "predicate": "设计",
+      "to": "W090",
+      "case": "C24"
+    },
+    {
+      "id": "E079",
+      "from": "W090",
+      "predicate": "采用结构",
+      "to": "W091",
+      "case": "C24"
+    },
+    {
+      "id": "E080",
+      "from": "W090",
+      "predicate": "初期面料",
+      "to": "W092",
+      "case": "C24"
+    },
+    {
+      "id": "E081",
+      "from": "W090",
+      "predicate": "后期面料",
+      "to": "W093",
+      "case": "C24"
+    },
+    {
+      "id": "E082",
+      "from": "W089",
+      "predicate": "主持",
+      "to": "W094",
+      "case": "C24"
+    },
+    {
+      "id": "E083",
+      "from": "W095",
+      "predicate": "设计",
+      "to": "W096",
+      "case": "C25"
+    },
+    {
+      "id": "E084",
+      "from": "W096",
+      "predicate": "采用方法",
+      "to": "W097",
+      "case": "C25"
+    },
+    {
+      "id": "E085",
+      "from": "W096",
+      "predicate": "体现构想",
+      "to": "W098",
+      "case": "C25"
+    },
+    {
+      "id": "E086",
+      "from": "W099",
+      "predicate": "使用材料",
+      "to": "W100",
+      "case": "C26"
+    },
+    {
+      "id": "E087",
+      "from": "W099",
+      "predicate": "配置",
+      "to": "W101",
+      "case": "C26"
+    },
+    {
+      "id": "E088",
+      "from": "W102",
+      "predicate": "参与室内设计",
+      "to": "W099",
+      "case": "C26"
+    },
+    {
+      "id": "E089",
+      "from": "W089",
+      "predicate": "设计",
+      "to": "W103",
+      "case": "C27"
+    },
+    {
+      "id": "E090",
+      "from": "W103",
+      "predicate": "试制模型材料",
+      "to": "W104",
+      "case": "C27"
+    },
+    {
+      "id": "E091",
+      "from": "W103",
+      "predicate": "框架材料",
+      "to": "W105",
+      "case": "C27"
+    },
+    {
+      "id": "E092",
+      "from": "W103",
+      "predicate": "配置",
+      "to": "W106",
+      "case": "C27"
+    },
+    {
+      "id": "E093",
+      "from": "W107",
+      "predicate": "委托设计",
+      "to": "W103",
+      "case": "C28"
+    },
+    {
+      "id": "E094",
+      "from": "W107",
+      "predicate": "希望参考其家具",
+      "to": "W108",
+      "case": "C28"
+    },
+    {
+      "id": "E095",
+      "from": "W109",
+      "predicate": "设计",
+      "to": "W110",
+      "case": "C29"
+    },
+    {
+      "id": "E096",
+      "from": "W110",
+      "predicate": "采用方法",
+      "to": "W111",
+      "case": "C29"
+    },
+    {
+      "id": "E097",
+      "from": "W111",
+      "predicate": "支持",
+      "to": "W074",
+      "case": "C29"
+    },
+    {
+      "id": "E098",
+      "from": "W110",
+      "predicate": "使用材料",
+      "to": "W038",
+      "case": "C29"
+    },
+    {
+      "id": "E099",
+      "from": "W112",
+      "predicate": "撰写",
+      "to": "W113",
+      "case": "C30"
+    },
+    {
+      "id": "E100",
+      "from": "W113",
+      "predicate": "据作者论述推动",
+      "to": "W114",
+      "case": "C30"
+    },
+    {
+      "id": "E101",
+      "from": "W115",
+      "predicate": "参与设计",
+      "to": "W114",
+      "case": "C30"
+    },
+    {
+      "id": "E102",
+      "from": "W089",
+      "predicate": "设计",
+      "to": "W116",
+      "case": "C31"
+    },
+    {
+      "id": "E103",
+      "from": "W117",
+      "predicate": "设计",
+      "to": "W118",
+      "case": "C31"
+    },
+    {
+      "id": "E104",
+      "from": "W118",
+      "predicate": "沿用基本框架",
+      "to": "W116",
+      "case": "C31"
+    },
+    {
+      "id": "E105",
+      "from": "W118",
+      "predicate": "靠背包覆材料",
+      "to": "W092",
+      "case": "C31"
+    },
+    {
+      "id": "E106",
+      "from": "W108",
+      "predicate": "偏爱",
+      "to": "W090",
+      "case": "C32"
+    },
+    {
+      "id": "E107",
+      "from": "W108",
+      "predicate": "偏爱",
+      "to": "W119",
+      "case": "C32"
+    },
+    {
+      "id": "E108",
+      "from": "W089",
+      "predicate": "设计",
+      "to": "W119",
+      "case": "C32"
+    },
+    {
+      "id": "E109",
+      "from": "W108",
+      "predicate": "设计",
+      "to": "W120",
+      "case": "C33"
+    },
+    {
+      "id": "E110",
+      "from": "W120",
+      "predicate": "采用结构",
+      "to": "W121",
+      "case": "C33"
+    },
+    {
+      "id": "E111",
+      "from": "W121",
+      "predicate": "采用工序",
+      "to": "W122",
+      "case": "C33"
+    },
+    {
+      "id": "E112",
+      "from": "W108",
+      "predicate": "参与设计",
+      "to": "W123",
+      "case": "C33"
+    },
+    {
+      "id": "E113",
+      "from": "W123",
+      "predicate": "使用材料",
+      "to": "W105",
+      "case": "C33"
+    },
+    {
+      "id": "E114",
+      "from": "W123",
+      "predicate": "采用工序",
+      "to": "W122",
+      "case": "C33"
+    },
+    {
+      "id": "E115",
+      "from": "W108",
+      "predicate": "参与试验",
+      "to": "W124",
+      "case": "C33"
+    },
+    {
+      "id": "E116",
+      "from": "W124",
+      "predicate": "使用材料",
+      "to": "W125",
+      "case": "C33"
+    },
+    {
+      "id": "E117",
+      "from": "W125",
+      "predicate": "在悬臂试验中替代",
+      "to": "W126",
+      "case": "C33"
+    },
+    {
+      "id": "E118",
+      "from": "W127",
+      "predicate": "设计",
+      "to": "W128",
+      "case": "C34"
+    },
+    {
+      "id": "E119",
+      "from": "W128",
+      "predicate": "采用结构",
+      "to": "W129",
+      "case": "C34"
+    },
+    {
+      "id": "E120",
+      "from": "W128",
+      "predicate": "配置",
+      "to": "W130",
+      "case": "C34"
+    },
+    {
+      "id": "E121",
+      "from": "W131",
+      "predicate": "设计",
+      "to": "W132",
+      "case": "C35"
+    },
+    {
+      "id": "E122",
+      "from": "W132",
+      "predicate": "采用结构",
+      "to": "W133",
+      "case": "C35"
+    },
+    {
+      "id": "E123",
+      "from": "W134",
+      "predicate": "订购300张",
+      "to": "W132",
+      "case": "C35"
+    },
+    {
+      "id": "E124",
+      "from": "W135",
+      "predicate": "重新关注",
+      "to": "W063",
+      "case": "C36"
+    },
+    {
+      "id": "E125",
+      "from": "W135",
+      "predicate": "研究兴趣",
+      "to": "W064",
+      "case": "C36"
+    },
+    {
+      "id": "E126",
+      "from": "W135",
+      "predicate": "设计",
+      "to": "W136",
+      "case": "C37"
+    },
+    {
+      "id": "E127",
+      "from": "W136",
+      "predicate": "采用工序",
+      "to": "W064",
+      "case": "C37"
+    },
+    {
+      "id": "E128",
+      "from": "W136",
+      "predicate": "包含",
+      "to": "W137",
+      "case": "C37"
+    },
+    {
+      "id": "E129",
+      "from": "W138",
+      "predicate": "设计",
+      "to": "W139",
+      "case": "C38"
+    },
+    {
+      "id": "E130",
+      "from": "W139",
+      "predicate": "采用结构",
+      "to": "W140",
+      "case": "C38"
+    },
+    {
+      "id": "E131",
+      "from": "W139",
+      "predicate": "初期面料",
+      "to": "W093",
+      "case": "C38"
+    },
+    {
+      "id": "E132",
+      "from": "W139",
+      "predicate": "后期面料",
+      "to": "W141",
+      "case": "C38"
+    },
+    {
+      "id": "E133",
+      "from": "W142",
+      "predicate": "使用材料",
+      "to": "W105",
+      "case": "C39"
+    },
+    {
+      "id": "E134",
+      "from": "W142",
+      "predicate": "应用场景",
+      "to": "W143",
+      "case": "C39"
+    },
+    {
+      "id": "E135",
+      "from": "W144",
+      "predicate": "制造",
+      "to": "W145",
+      "case": "C39"
+    },
+    {
+      "id": "E136",
+      "from": "W145",
+      "predicate": "使用材料",
+      "to": "W146",
+      "case": "C39"
+    },
+    {
+      "id": "E137",
+      "from": "W147",
+      "predicate": "组织",
+      "to": "W148",
+      "case": "C40"
+    },
+    {
+      "id": "E138",
+      "from": "W147",
+      "predicate": "设立",
+      "to": "W149",
+      "case": "C40"
+    },
+    {
+      "id": "E139",
+      "from": "W149",
+      "predicate": "调整",
+      "to": "W150",
+      "case": "C40"
+    },
+    {
+      "id": "E140",
+      "from": "W151",
+      "predicate": "在教材所述情境下限制",
+      "to": "W152",
+      "case": "C41"
+    },
+    {
+      "id": "E141",
+      "from": "W153",
+      "predicate": "使用",
+      "to": "W151",
+      "case": "C41"
+    },
+    {
+      "id": "E142",
+      "from": "W154",
+      "predicate": "出版",
+      "to": "W155",
+      "case": "C42"
+    },
+    {
+      "id": "E143",
+      "from": "W155",
+      "predicate": "早期插画工序",
+      "to": "W047",
+      "case": "C42"
+    },
+    {
+      "id": "E144",
+      "from": "W155",
+      "predicate": "后续插画工序",
+      "to": "W156",
+      "case": "C42"
+    },
+    {
+      "id": "E145",
+      "from": "W157",
+      "predicate": "绘制",
+      "to": "W158",
+      "case": "C43"
+    },
+    {
+      "id": "E146",
+      "from": "W158",
+      "predicate": "原稿工序",
+      "to": "W159",
+      "case": "C43"
+    },
+    {
+      "id": "E147",
+      "from": "W158",
+      "predicate": "采用工序",
+      "to": "W047",
+      "case": "C43"
+    },
+    {
+      "id": "E148",
+      "from": "W160",
+      "predicate": "参与",
+      "to": "W152",
+      "case": "C44"
+    },
+    {
+      "id": "E149",
+      "from": "W160",
+      "predicate": "参与",
+      "to": "W161",
+      "case": "C44"
+    },
+    {
+      "id": "E150",
+      "from": "W160",
+      "predicate": "制作",
+      "to": "W162",
+      "case": "C44"
+    },
+    {
+      "id": "E151",
+      "from": "W163",
+      "predicate": "遵循",
+      "to": "W164",
+      "case": "C45"
+    },
+    {
+      "id": "E152",
+      "from": "W163",
+      "predicate": "遵循",
+      "to": "W165",
+      "case": "C45"
+    },
+    {
+      "id": "E153",
+      "from": "W163",
+      "predicate": "支持",
+      "to": "W166",
+      "case": "C45"
+    },
+    {
+      "id": "E154",
+      "from": "W167",
+      "predicate": "采用工序",
+      "to": "W168",
+      "case": "C46"
+    },
+    {
+      "id": "E155",
+      "from": "W167",
+      "predicate": "采用工序",
+      "to": "W169",
+      "case": "C46"
+    },
+    {
+      "id": "E156",
+      "from": "W169",
+      "predicate": "形成",
+      "to": "W170",
+      "case": "C46"
+    },
+    {
+      "id": "E157",
+      "from": "W171",
+      "predicate": "采用工序",
+      "to": "W172",
+      "case": "C47"
+    },
+    {
+      "id": "E158",
+      "from": "W172",
+      "predicate": "先于本例中的",
+      "to": "W173",
+      "case": "C47"
+    },
+    {
+      "id": "E159",
+      "from": "W173",
+      "predicate": "先于本例中的",
+      "to": "W174",
+      "case": "C47"
+    },
+    {
+      "id": "E160",
+      "from": "W171",
+      "predicate": "书中提到的产地",
+      "to": "W175",
+      "case": "C47"
+    },
+    {
+      "id": "E161",
+      "from": "W027",
+      "predicate": "在唐代与之并存",
+      "to": "W176",
+      "case": "C48"
+    },
+    {
+      "id": "E162",
+      "from": "W177",
+      "predicate": "擅长",
+      "to": "W178",
+      "case": "C48"
+    },
+    {
+      "id": "E163",
+      "from": "W178",
+      "predicate": "属于",
+      "to": "W176",
+      "case": "C48"
+    },
+    {
+      "id": "E164",
+      "from": "W179",
+      "predicate": "采用工序",
+      "to": "W019",
+      "case": "C49"
+    },
+    {
+      "id": "E165",
+      "from": "W179",
+      "predicate": "采用版式",
+      "to": "W180",
+      "case": "C49"
+    },
+    {
+      "id": "E166",
+      "from": "W181",
+      "predicate": "参与设计",
+      "to": "W179",
+      "case": "C49"
+    },
+    {
+      "id": "E167",
+      "from": "W171",
+      "predicate": "使用材料",
+      "to": "W182",
+      "case": "C50"
+    },
+    {
+      "id": "E168",
+      "from": "W182",
+      "predicate": "教材所述主要来源地",
+      "to": "W183",
+      "case": "C50"
+    },
+    {
+      "id": "E169",
+      "from": "W184",
+      "predicate": "组织生产",
+      "to": "W185",
+      "case": "C51"
+    },
+    {
+      "id": "E170",
+      "from": "W185",
+      "predicate": "采用方法",
+      "to": "W073",
+      "case": "C51"
+    },
+    {
+      "id": "E171",
+      "from": "W185",
+      "predicate": "通过不同装饰实现",
+      "to": "W074",
+      "case": "C51"
+    },
+    {
+      "id": "E172",
+      "from": "W186",
+      "predicate": "创办",
+      "to": "W187",
+      "case": "C52"
+    },
+    {
+      "id": "E173",
+      "from": "W186",
+      "predicate": "生产",
+      "to": "W188",
+      "case": "C52"
+    },
+    {
+      "id": "E174",
+      "from": "W188",
+      "predicate": "包含",
+      "to": "W189",
+      "case": "C52"
+    },
+    {
+      "id": "E175",
+      "from": "W189",
+      "predicate": "采用工序",
+      "to": "W010",
+      "case": "C52"
+    },
+    {
+      "id": "E176",
+      "from": "W189",
+      "predicate": "以此连接器身",
+      "to": "W190",
+      "case": "C52"
+    },
+    {
+      "id": "E177",
+      "from": "W191",
+      "predicate": "参与模型设计",
+      "to": "W188",
+      "case": "C53"
+    },
+    {
+      "id": "E178",
+      "from": "W192",
+      "predicate": "参与模型设计",
+      "to": "W188",
+      "case": "C53"
+    },
+    {
+      "id": "E179",
+      "from": "W188",
+      "predicate": "采用风格",
+      "to": "W193",
+      "case": "C53"
+    },
+    {
+      "id": "E180",
+      "from": "W194",
+      "predicate": "制作",
+      "to": "W195",
+      "case": "C54"
+    },
+    {
+      "id": "E181",
+      "from": "W195",
+      "predicate": "安装于",
+      "to": "W196",
+      "case": "C54"
+    },
+    {
+      "id": "E182",
+      "from": "W195",
+      "predicate": "有助于",
+      "to": "W031",
+      "case": "C54"
+    },
+    {
+      "id": "E183",
+      "from": "W040",
+      "predicate": "参与",
+      "to": "W197",
+      "case": "C55"
+    },
+    {
+      "id": "E184",
+      "from": "W042",
+      "predicate": "设计",
+      "to": "W198",
+      "case": "C55"
+    },
+    {
+      "id": "E185",
+      "from": "W198",
+      "predicate": "为其设计",
+      "to": "W040",
+      "case": "C55"
+    },
+    {
+      "id": "E186",
+      "from": "W198",
+      "predicate": "使用材料",
+      "to": "W199",
+      "case": "C55"
+    },
+    {
+      "id": "E187",
+      "from": "W200",
+      "predicate": "首任主席任职于",
+      "to": "W201",
+      "case": "C56"
+    },
+    {
+      "id": "E188",
+      "from": "W201",
+      "predicate": "以展览和讲座推广",
+      "to": "W202",
+      "case": "C56"
+    },
+    {
+      "id": "E189",
+      "from": "W200",
+      "predicate": "设计",
+      "to": "W203",
+      "case": "C56"
+    },
+    {
+      "id": "E190",
+      "from": "W200",
+      "predicate": "设计",
+      "to": "W204",
+      "case": "C56"
+    },
+    {
+      "id": "E191",
+      "from": "W205",
+      "predicate": "试验",
+      "to": "W122",
+      "case": "C57"
+    },
+    {
+      "id": "E192",
+      "from": "W122",
+      "predicate": "在早期试验中替代",
+      "to": "W206",
+      "case": "C57"
+    },
+    {
+      "id": "E193",
+      "from": "W205",
+      "predicate": "创办",
+      "to": "W207",
+      "case": "C58"
+    },
+    {
+      "id": "E194",
+      "from": "W207",
+      "predicate": "生产",
+      "to": "W208",
+      "case": "C58"
+    },
+    {
+      "id": "E195",
+      "from": "W208",
+      "predicate": "采用工序",
+      "to": "W209",
+      "case": "C58"
+    },
+    {
+      "id": "E196",
+      "from": "W209",
+      "predicate": "接续工序",
+      "to": "W210",
+      "case": "C58"
+    },
+    {
+      "id": "E197",
+      "from": "W205",
+      "predicate": "尝试",
+      "to": "W211",
+      "case": "C58"
+    },
+    {
+      "id": "E198",
+      "from": "W205",
+      "predicate": "设计",
+      "to": "W212",
+      "case": "C59"
+    },
+    {
+      "id": "E199",
+      "from": "W212",
+      "predicate": "属于",
+      "to": "W208",
+      "case": "C59"
+    },
+    {
+      "id": "E200",
+      "from": "W208",
+      "predicate": "采用工序",
+      "to": "W122",
+      "case": "C59"
+    },
+    {
+      "id": "E201",
+      "from": "W207",
+      "predicate": "采用方法",
+      "to": "W213",
+      "case": "C59"
+    },
+    {
+      "id": "E202",
+      "from": "W213",
+      "predicate": "支持",
+      "to": "W074",
+      "case": "C59"
+    },
+    {
+      "id": "E203",
+      "from": "W214",
+      "predicate": "借店名传播其名称",
+      "to": "W215",
+      "case": "C60"
+    },
+    {
+      "id": "E204",
+      "from": "W215",
+      "predicate": "共同诉求",
+      "to": "W216",
+      "case": "C60"
+    },
+    {
+      "id": "E205",
+      "from": "W050",
+      "predicate": "引领",
+      "to": "W217",
+      "case": "C61"
+    },
+    {
+      "id": "E206",
+      "from": "W050",
+      "predicate": "采用纹样",
+      "to": "W043",
+      "case": "C61"
+    },
+    {
+      "id": "E207",
+      "from": "W050",
+      "predicate": "设计",
+      "to": "W053",
+      "case": "C61"
+    },
+    {
+      "id": "E208",
+      "from": "W218",
+      "predicate": "参与创建",
+      "to": "W219",
+      "case": "C62"
+    },
+    {
+      "id": "E209",
+      "from": "W219",
+      "predicate": "主张",
+      "to": "W220",
+      "case": "C62"
+    },
+    {
+      "id": "E210",
+      "from": "W219",
+      "predicate": "目标",
+      "to": "W221",
+      "case": "C62"
+    },
+    {
+      "id": "E211",
+      "from": "W070",
+      "predicate": "加入",
+      "to": "W219",
+      "case": "C63"
+    },
+    {
+      "id": "E212",
+      "from": "W070",
+      "predicate": "担任艺术总监的机构",
+      "to": "W222",
+      "case": "C63"
+    },
+    {
+      "id": "E213",
+      "from": "W219",
+      "predicate": "通过年刊介绍",
+      "to": "W223",
+      "case": "C63"
+    },
+    {
+      "id": "E214",
+      "from": "W218",
+      "predicate": "在会上提出主张",
+      "to": "W224",
+      "case": "C64"
+    },
+    {
+      "id": "E215",
+      "from": "W225",
+      "predicate": "在会上回应",
+      "to": "W224",
+      "case": "C64"
+    },
+    {
+      "id": "E216",
+      "from": "W218",
+      "predicate": "倡导",
+      "to": "W226",
+      "case": "C64"
+    },
+    {
+      "id": "E217",
+      "from": "W225",
+      "predicate": "反对强制推行",
+      "to": "W226",
+      "case": "C64"
+    },
+    {
+      "id": "E218",
+      "from": "W225",
+      "predicate": "强调",
+      "to": "W227",
+      "case": "C64"
+    },
+    {
+      "id": "E219",
+      "from": "W085",
+      "predicate": "后来成为核心人物的运动",
+      "to": "W228",
+      "case": "C65"
+    },
+    {
+      "id": "E220",
+      "from": "W085",
+      "predicate": "参与",
+      "to": "W229",
+      "case": "C65"
+    },
+    {
+      "id": "E221",
+      "from": "W230",
+      "predicate": "主编",
+      "to": "W231",
+      "case": "C66"
+    },
+    {
+      "id": "E222",
+      "from": "W085",
+      "predicate": "担任艺术总监",
+      "to": "W231",
+      "case": "C66"
+    },
+    {
+      "id": "E223",
+      "from": "W230",
+      "predicate": "创作",
+      "to": "W086",
+      "case": "C66"
+    },
+    {
+      "id": "E224",
+      "from": "W232",
+      "predicate": "参与",
+      "to": "W233",
+      "case": "C67"
+    },
+    {
+      "id": "E225",
+      "from": "W232",
+      "predicate": "在刊物中表明立场",
+      "to": "W234",
+      "case": "C67"
+    },
+    {
+      "id": "E226",
+      "from": "W232",
+      "predicate": "自述认同",
+      "to": "W235",
+      "case": "C67"
+    },
+    {
+      "id": "E227",
+      "from": "W236",
+      "predicate": "参与",
+      "to": "W219",
+      "case": "C68"
+    },
+    {
+      "id": "E228",
+      "from": "W236",
+      "predicate": "任校长",
+      "to": "W237",
+      "case": "C68"
+    },
+    {
+      "id": "E229",
+      "from": "W237",
+      "predicate": "采用方法",
+      "to": "W238",
+      "case": "C68"
+    },
+    {
+      "id": "E230",
+      "from": "W236",
+      "predicate": "提出",
+      "to": "W239",
+      "case": "C69"
+    },
+    {
+      "id": "E231",
+      "from": "W240",
+      "predicate": "设计",
+      "to": "W241",
+      "case": "C69"
+    },
+    {
+      "id": "E232",
+      "from": "W241",
+      "predicate": "教材据以说明",
+      "to": "W239",
+      "case": "C69"
+    },
+    {
+      "id": "E233",
+      "from": "W241",
+      "predicate": "采用",
+      "to": "W242",
+      "case": "C69"
+    },
+    {
+      "id": "E234",
+      "from": "W094",
+      "predicate": "隶属于",
+      "to": "W237",
+      "case": "C70"
+    },
+    {
+      "id": "E235",
+      "from": "W243",
+      "predicate": "隶属于",
+      "to": "W237",
+      "case": "C70"
+    },
+    {
+      "id": "E236",
+      "from": "W244",
+      "predicate": "隶属于",
+      "to": "W237",
+      "case": "C70"
+    },
+    {
+      "id": "E237",
+      "from": "W245",
+      "predicate": "管理",
+      "to": "W243",
+      "case": "C70"
+    },
+    {
+      "id": "E238",
+      "from": "W246",
+      "predicate": "协助管理",
+      "to": "W244",
+      "case": "C70"
+    },
+    {
+      "id": "E239",
+      "from": "W240",
+      "predicate": "管理",
+      "to": "W244",
+      "case": "C70"
+    },
+    {
+      "id": "E240",
+      "from": "W247",
+      "predicate": "参与设计",
+      "to": "W248",
+      "case": "C71"
+    },
+    {
+      "id": "E241",
+      "from": "W249",
+      "predicate": "生产",
+      "to": "W248",
+      "case": "C71"
+    },
+    {
+      "id": "E242",
+      "from": "W248",
+      "predicate": "配置",
+      "to": "W250",
+      "case": "C71"
+    },
+    {
+      "id": "E243",
+      "from": "W250",
+      "predicate": "用于",
+      "to": "W251",
+      "case": "C71"
+    },
+    {
+      "id": "E244",
+      "from": "W247",
+      "predicate": "参与设计的工作室",
+      "to": "W243",
+      "case": "C71"
+    },
+    {
+      "id": "E245",
+      "from": "W096",
+      "predicate": "陈列",
+      "to": "W252",
+      "case": "C72"
+    },
+    {
+      "id": "E246",
+      "from": "W096",
+      "predicate": "陈列",
+      "to": "W253",
+      "case": "C72"
+    },
+    {
+      "id": "E247",
+      "from": "W095",
+      "predicate": "其家具观被比作",
+      "to": "W226",
+      "case": "C72"
+    },
+    {
+      "id": "E248",
+      "from": "W108",
+      "predicate": "设计",
+      "to": "W254",
+      "case": "C73"
+    },
+    {
+      "id": "E249",
+      "from": "W255",
+      "predicate": "在英国销售",
+      "to": "W254",
+      "case": "C73"
+    },
+    {
+      "id": "E250",
+      "from": "W254",
+      "predicate": "应用场景",
+      "to": "W256",
+      "case": "C73"
+    },
+    {
+      "id": "E251",
+      "from": "W254",
+      "predicate": "采用工序",
+      "to": "W122",
+      "case": "C73"
+    },
+    {
+      "id": "E252",
+      "from": "W232",
+      "predicate": "发起",
+      "to": "W257",
+      "case": "C74"
+    },
+    {
+      "id": "E253",
+      "from": "W258",
+      "predicate": "签署",
+      "to": "W259",
+      "case": "C74"
+    },
+    {
+      "id": "E254",
+      "from": "W259",
+      "predicate": "提出",
+      "to": "W260",
+      "case": "C74"
+    },
+    {
+      "id": "E255",
+      "from": "W261",
+      "predicate": "设计",
+      "to": "W262",
+      "case": "C75"
+    },
+    {
+      "id": "E256",
+      "from": "W261",
+      "predicate": "加入",
+      "to": "W257",
+      "case": "C75"
+    },
+    {
+      "id": "E257",
+      "from": "W262",
+      "predicate": "采用结构",
+      "to": "W263",
+      "case": "C75"
+    },
+    {
+      "id": "E258",
+      "from": "W262",
+      "predicate": "使用材料",
+      "to": "W264",
+      "case": "C75"
+    },
+    {
+      "id": "E259",
+      "from": "W262",
+      "predicate": "1923年版本采用",
+      "to": "W265",
+      "case": "C75"
+    },
+    {
+      "id": "E260",
+      "from": "W261",
+      "predicate": "共同设计",
+      "to": "W266",
+      "case": "C76"
+    },
+    {
+      "id": "E261",
+      "from": "W267",
+      "predicate": "共同设计",
+      "to": "W266",
+      "case": "C76"
+    },
+    {
+      "id": "E262",
+      "from": "W267",
+      "predicate": "引入",
+      "to": "W268",
+      "case": "C76"
+    },
+    {
+      "id": "E263",
+      "from": "W268",
+      "predicate": "支持",
+      "to": "W269",
+      "case": "C76"
+    },
+    {
+      "id": "E264",
+      "from": "W110",
+      "predicate": "受其影响",
+      "to": "W257",
+      "case": "C77"
+    },
+    {
+      "id": "E265",
+      "from": "W110",
+      "predicate": "受其影响",
+      "to": "W270",
+      "case": "C77"
+    },
+    {
+      "id": "E266",
+      "from": "W261",
+      "predicate": "设计",
+      "to": "W271",
+      "case": "C78"
+    },
+    {
+      "id": "E267",
+      "from": "W271",
+      "predicate": "使用材料",
+      "to": "W264",
+      "case": "C78"
+    },
+    {
+      "id": "E268",
+      "from": "W271",
+      "predicate": "采用方法",
+      "to": "W073",
+      "case": "C78"
+    },
+    {
+      "id": "E269",
+      "from": "W271",
+      "predicate": "采用工序",
+      "to": "W209",
+      "case": "C78"
+    },
+    {
+      "id": "E270",
+      "from": "W271",
+      "predicate": "由顾客完成",
+      "to": "W210",
+      "case": "C78"
+    },
+    {
+      "id": "E271",
+      "from": "W108",
+      "predicate": "参与创立",
+      "to": "W272",
+      "case": "C79"
+    },
+    {
+      "id": "E272",
+      "from": "W272",
+      "predicate": "销售",
+      "to": "W254",
+      "case": "C79"
+    },
+    {
+      "id": "E273",
+      "from": "W272",
+      "predicate": "销售",
+      "to": "W204",
+      "case": "C79"
+    },
+    {
+      "id": "E274",
+      "from": "W272",
+      "predicate": "组织",
+      "to": "W273",
+      "case": "C79"
+    },
+    {
+      "id": "E275",
+      "from": "W274",
+      "predicate": "倡导",
+      "to": "W064",
+      "case": "C80"
+    },
+    {
+      "id": "E276",
+      "from": "W274",
+      "predicate": "推动",
+      "to": "W275",
+      "case": "C80"
+    },
+    {
+      "id": "E277",
+      "from": "W274",
+      "predicate": "参与",
+      "to": "W273",
+      "case": "C80"
+    },
+    {
+      "id": "E278",
+      "from": "W274",
+      "predicate": "出版",
+      "to": "W276",
+      "case": "C80"
+    },
+    {
+      "id": "E279",
+      "from": "W277",
+      "predicate": "设计",
+      "to": "W278",
+      "case": "C81"
+    },
+    {
+      "id": "E280",
+      "from": "W278",
+      "predicate": "据教材参照",
+      "to": "W279",
+      "case": "C81"
+    },
+    {
+      "id": "E281",
+      "from": "W279",
+      "predicate": "出自",
+      "to": "W243",
+      "case": "C81"
+    },
+    {
+      "id": "E282",
+      "from": "W280",
+      "predicate": "创作",
+      "to": "W281",
+      "case": "C82"
+    },
+    {
+      "id": "E283",
+      "from": "W281",
+      "predicate": "采用工序",
+      "to": "W087",
+      "case": "C82"
+    },
+    {
+      "id": "E284",
+      "from": "W281",
+      "predicate": "表现对象",
+      "to": "W237",
+      "case": "C82"
+    },
+    {
+      "id": "E285",
+      "from": "W282",
+      "predicate": "使用",
+      "to": "W196",
+      "case": "C83"
+    },
+    {
+      "id": "E286",
+      "from": "W282",
+      "predicate": "采用工序",
+      "to": "W283",
+      "case": "C83"
+    },
+    {
+      "id": "E287",
+      "from": "W282",
+      "predicate": "在本例中使用",
+      "to": "W284",
+      "case": "C83"
+    }
+  ],
+  "museums": [
+    {
+      "id": "M1",
+      "museum": "大都会艺术博物馆",
+      "number": "1999.325.4",
+      "node": "W005",
+      "url": "https://www.metmuseum.org/art/collection/search/327600",
+      "note": "教材图2.03与馆藏号1999.325.4相符。教材图注为苏美尔、公元前2350—前2150年，馆方分类为阿卡德、约公元前2250—前2150年。并列保存两种著录。现代印记仅供观察图案。"
+    },
+    {
+      "id": "M2",
+      "museum": "纽约现代艺术博物馆",
+      "number": "229.1934",
+      "node": "W090",
+      "url": "https://www.moma.org/collection/works/2851",
+      "note": "馆方将本件定为1927—1928年，同时提到1925年的早期版本。本件为镀铬钢管和帆布，书中早期方案的材料另行保留。"
+    },
+    {
+      "id": "M3",
+      "museum": "纽约现代艺术博物馆",
+      "number": "836.1942",
+      "node": "W103",
+      "url": "https://www.moma.org/collection/works/4463",
+      "note": "馆方著录1935—1936年、层压桦木与软垫，制造商为伦敦 Isokon。对照教材图23.05的1936年。"
+    },
+    {
+      "id": "M4",
+      "museum": "维多利亚州国立美术馆",
+      "number": "2007.792",
+      "node": "W103",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/work/83922/",
+      "note": "馆方分列1935—1936年设计和约1962年制造。此件与M3属于同一设计的不同馆藏实例。"
+    },
+    {
+      "id": "M5",
+      "museum": "纽约现代艺术博物馆",
+      "number": "487.1953",
+      "node": "W262",
+      "url": "https://www.moma.org/collection/works/4044",
+      "note": "馆方将初始设计和约1923年的配色分列，并提到市售标准规格木料和量产设想。实际产量仍须另找工坊记录。"
+    },
+    {
+      "id": "M6",
+      "museum": "纽约现代艺术博物馆",
+      "number": "490.1953",
+      "node": "W279",
+      "url": "https://www.moma.org/collection/works/4056",
+      "note": "Table lamp。Wilhelm Wagenfeld 与 Carl Jakob Jucker 共同署名，馆方给出1923—1924年。对读第36章第887页所述的1924年设计。陶特在日所作台灯为另一件设计。"
+    },
+    {
+      "id": "M7",
+      "museum": "纽约现代艺术博物馆",
+      "number": "191.1958",
+      "node": "W248",
+      "url": "https://www.moma.org/collection/works/2463",
+      "note": "Kandem Bedside Table Lamp，1928年。馆方列 Marianne Brandt 与 Hin Bredendieck 两人。教材图21.18列布兰德，书内关系仍用“参与设计”。"
+    }
+  ],
+  "topics": [
+    {
+      "question": "同一位设计师，支撑材料如何变化？",
+      "answer": "第21、23、26章的 Marcel Breuer 译名有别。先按英文名归并，再比较瓦西里椅和 Isokon 长椅各自的框架。铝只出现在后者的模型阶段。",
+      "path": [
+        "W090",
+        "W089",
+        "W103",
+        "W105",
+        "W123"
+      ]
+    },
+    {
+      "question": "相似的形态何时能说明借鉴？",
+      "answer": "第26章明说 F-17 沿用 Cesca 的基本框架，另说明座面、靠背的改动。阿尔托购买或喜欢某把椅子，只能支持接触和选择，无法单凭偏好确定借鉴了哪一部件。",
+      "path": [
+        "W118",
+        "W116",
+        "W089",
+        "W090",
+        "W108"
+      ]
+    },
+    {
+      "question": "零件统一会让产品都一样吗？",
+      "answer": "第17章用有限的壶身配合多种肌理、把手和底座。第24章将 Giso 灯的多种款式归于部件标准化。两处都支持讨论系列变化，不能据此推定两家公司互相影响。",
+      "path": [
+        "W071",
+        "W073",
+        "W074",
+        "W111",
+        "W110"
+      ]
+    },
+    {
+      "question": "印刷技术改变了哪些步骤？",
+      "answer": "第5、6、7、16章出现不同活字与字形。第8章的印刷加速还保留了手工排字。按具体工序比较，才能分清重复使用、排版和压印速度。",
+      "path": [
+        "W018",
+        "W019",
+        "W023",
+        "W024",
+        "W014"
+      ]
+    },
+    {
+      "question": "一位创作者如何在两卷中再次出现？",
+      "answer": "第15章谈波萨达更换媒介。第29章写迪亚斯·德·莱昂重新关注波萨达，并在《小银铃》中将木刻用于多种书页部位。这里记录接受与创作，师承仍需另证。",
+      "path": [
+        "W065",
+        "W063",
+        "W135",
+        "W136",
+        "W064"
+      ]
+    },
+    {
+      "question": "采用标准木料能证明椅子已经量产吗？",
+      "answer": "里特维德为红蓝椅选用市售规格木料，曾希望家具能量产（M5）。第24章第178页却明确记载工坊持续改样，该椅的生产没有标准化。第181页的拆运与顾客组装说的是 Krat 家具。第11章第297–298页另记索耐特公司的互换构件。三例分别说明选材、分工与系列组织。",
+      "path": [
+        "W262",
+        "W261",
+        "W271",
+        "W209",
+        "W208",
+        "W122",
+        "W254",
+        "W255"
+      ]
+    },
+    {
+      "question": "1914年关于“类型化”的争论，到底在争什么？",
+      "answer": "第17章第542页与同年报刊资料L01都保留了双方的不同立场。穆特修斯希望借典型形式建立共同品位，凡·德·维尔德关心创作自主。第22章第105页的家具观可供对照。组织成员身份也能把检索引向包豪斯，成员并不必然赞同同一主张。",
+      "path": [
+        "W225",
+        "W226",
+        "W218",
+        "W219",
+        "W236",
+        "W237",
+        "W094",
+        "W089"
+      ]
+    },
+    {
+      "question": "陶特在日本设计的台灯，参照了哪一件作品？",
+      "answer": "第36章第887页提到1924年金属工作室的台灯。对应设计见 M6，署名为 Wagenfeld 与 Jucker。图21.18中的 Kandem 床头灯标为1928年，M7列 Brandt 与 Bredendieck 两人。两款设计的作者、年代均有区别。",
+      "path": [
+        "W248",
+        "W247",
+        "W243",
+        "W279",
+        "W278",
+        "W277"
+      ]
+    },
+    {
+      "question": "一件青花瓷的产地能从蓝色颜料判断吗？",
+      "answer": "第5章第97页给出景德镇及绘饰、上釉、烧窑的次序。第7章第178页谈到颜料多来自波斯。检索时分别询问器物在哪里制造、原料从何处取得，才不会把原料来源当成单件器物的产地。",
+      "path": [
+        "W175",
+        "W171",
+        "W182",
+        "W183"
+      ]
+    },
+    {
+      "question": "同样使用木刻，作品如何到达读者？",
+      "answer": "第15章第475页讲波萨达更换制版媒介。第29章第540–541页可查对波萨达的重新关注及童书《小银铃》的设计。第35章第869页则给出鲁迅出版木刻集和组织展览的例子。三章材料可按媒介、书页和展示渠道对读，跨地域传播仍需独立证据。",
+      "path": [
+        "W274",
+        "W064",
+        "W063",
+        "W135",
+        "W136"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "A01",
+      "location": "第21章第71页与第23章第143–144页",
+      "question": "布劳耶和布鲁尔要不要分成两张人物卡？",
+      "human": "待本人复核",
+      "sources": [
+        "C24",
+        "C26",
+        "C27"
+      ],
+      "answer": "我觉得这两处可以合并。单看中文名字确实容易当成两个人，但第21章和第23章括号里写的都是 Marcel Breuer。再看他在包豪斯负责家具工作室、后来到英国参与家具设计的经历，前后也接得上。",
+      "action": "人物统一用 W089，两个译名都保留。搜“布劳耶”和“布鲁尔”都能找到这张卡。",
+      "targets": [
+        "W089",
+        "E078",
+        "E089"
+      ]
+    },
+    {
+      "id": "A02",
+      "location": "第21章第71–72页、图21.17与M2",
+      "question": "瓦西里椅到底写1925年还是1927—1928年？",
+      "human": "待本人复核",
+      "sources": [
+        "C24",
+        "C71",
+        "M2"
+      ],
+      "answer": "我觉得两个时间都要留。第21章的正文和图21.17讲的是1925年的设计。纽约现代艺术博物馆在藏品页上写了1927—1928年，往下读又专门提到了1925年的早期版本。要是只抄网页最上面的年份，早期设计就被漏掉了。",
+      "action": "1925年放在早期设计下，1927—1928年跟着馆藏号229.1934走。镀镍、镀铬两种表面处理也各自注明出处。",
+      "targets": [
+        "E078",
+        "E079",
+        "E080",
+        "E081"
+      ]
+    },
+    {
+      "id": "A03",
+      "location": "第23章第144页、图23.05与L03、M3、M4",
+      "question": "Isokon 长椅用了铝，为什么还要记胶合板？",
+      "human": "待本人复核",
+      "sources": [
+        "C27",
+        "L03",
+        "M3",
+        "M4"
+      ],
+      "answer": "我把这把椅子的制作过程拆开来看。第23章先说布鲁尔做了铝制模型，后面才说胶合板框架和填充软垫。再看两家博物馆的记录，连同一款设计也会有不同年代的实物。墨尔本那一件约在1962年制造，设计时间却是1935—1936年。",
+      "action": "模型用铝、框架用胶合板、成品配软垫，分成三条记录。约1962年只跟随维多利亚州国立美术馆的藏品。",
+      "targets": [
+        "E090",
+        "E091",
+        "E092"
+      ]
+    },
+    {
+      "id": "A04",
+      "location": "第26章第326、332–333页",
+      "question": "喜欢一把椅子，就能说明沿用了它的设计吗？",
+      "human": "待本人复核",
+      "sources": [
+        "C31",
+        "C32",
+        "C33"
+      ],
+      "answer": "我觉得要具体到某个部件才好判断。书里说 F-17 沿用了 Cesca 椅的基本框架，座面和靠背又有调整，这就能写清楚借用了哪里。阿尔托喜欢瓦西里椅，也给自己家订购过，可这段经历还说明不了他后来照搬了哪一部分。",
+      "action": "F-17 用“沿用基本框架”，阿尔托与瓦西里椅用“偏爱”。悬臂试验中层压桦木替代弹性钢管，另记为材料变化。",
+      "targets": [
+        "E104",
+        "E106",
+        "E117"
+      ]
+    },
+    {
+      "id": "A05",
+      "location": "第17章第540页与第24章第179页",
+      "question": "电水壶和吊灯都有很多款，能连一条“影响”吗？",
+      "human": "待本人复核",
+      "sources": [
+        "C19",
+        "C29"
+      ],
+      "answer": "我会把这两例放在一起比较，但不画从贝伦斯指向吉斯本的影响线。电水壶是把几种壶身、把手和底座搭配起来，Giso 灯靠标准化部件做出多种款式。两处都能说明款式为什么多，书里却没有交代设计师之间怎样传递了这个办法。",
+      "action": "两例都可从“产品系列变化”查到。电水壶的锻痕保留机器制作和手工打造两种可能。",
+      "targets": [
+        "E063",
+        "E064",
+        "E096",
+        "E097"
+      ]
+    },
+    {
+      "id": "A06",
+      "location": "第2章第45页与M1",
+      "question": "印章右边那块图案也算一件古代遗物吗？",
+      "human": "保留",
+      "sources": [
+        "C02",
+        "M1"
+      ],
+      "answer": "我会先看图注里“现代印记”这几个字。右边的图案能帮我看清圆柱滚过泥面后是什么效果，却不能当成另一件出土封泥。还有一点容易忽略，书上写的是苏美尔，馆方写的是阿卡德。两处藏号相同，年代起点却不同。",
+      "action": "按藏号1999.325.4归为一件。教材记公元前2350—前2150年，馆方记约公元前2250—前2150年。两种著录并列，保留分歧。",
+      "targets": [
+        "E004",
+        "E005",
+        "E006"
+      ],
+      "spot_check": {
+        "decision": "保留",
+        "statement": "按藏号登记一件印章。右边的现代印记作为图像参照。教材和馆方关于文化归属、起始年代的不同写法同时保留。",
+        "date": null,
+        "reason": null
+      }
+    },
+    {
+      "id": "A07",
+      "location": "第15章第475页与第29章第540–541页",
+      "question": "重新发现波萨达的作品，算不算师承？",
+      "human": "待本人复核",
+      "sources": [
+        "C17",
+        "C36",
+        "C37"
+      ],
+      "answer": "我觉得“重新发现”和“跟谁学过”差得挺远。第15章说的是波萨达自己怎样从石版转向木刻和锌版。第29章说迪亚斯·德·莱昂后来关注到他，还介绍了《小银铃》的木刻设计。仅凭这几段，我没法判断两个人有过直接授课的经历。",
+      "action": "保留“重新关注”。把《小银铃》的封面、插图和段首字母作为木刻进入书籍设计的例子，不增加师承关系。",
+      "targets": [
+        "E055",
+        "E124",
+        "E126",
+        "E128"
+      ]
+    },
+    {
+      "id": "A08",
+      "location": "第24章第178、181页与M5，第11章第297–298页",
+      "question": "红蓝椅用了标准规格木料，就说明已经量产了吗？",
+      "human": "保留",
+      "sources": [
+        "C75",
+        "M5",
+        "C78",
+        "C58",
+        "C59"
+      ],
+      "answer": "我觉得最容易混淆的是，买来的木料有统一尺寸，和工坊按同一个样式反复生产，是两回事。馆方提到里特维德希望家具将来能量产。教材第178页说得更具体，他在工坊里一直改样，没有把这款椅子的生产标准化。",
+      "action": "保留1918年的初始结构和约1923年的配色。拆运后由顾客组装属于 Krat 系列，互换构件另见索耐特公司的目录。",
+      "targets": [
+        "E257",
+        "E259",
+        "E269",
+        "E270",
+        "E201"
+      ],
+      "spot_check": {
+        "decision": "保留",
+        "statement": "把木料规格、量产意愿和工坊里的实际生产分开记录。不能仅凭用料规格就认定红蓝椅已在里特维德的工坊标准化量产。",
+        "date": null,
+        "reason": null
+      }
+    },
+    {
+      "id": "A09",
+      "location": "第17章第542页、第22章第105页与L01",
+      "question": "反对强制推行“类型化”，就是反对机器吗？",
+      "human": "待本人复核",
+      "sources": [
+        "C64",
+        "L01",
+        "C72"
+      ],
+      "answer": "我觉得把这场争论写成“支持机器”和“反对机器”，会把两个人真正争的东西漏掉。穆特修斯希望用比较稳定的形式建立共同品位。凡·德·维尔德担心的是，所有艺术家都得服从同一个审美标准。两人谈的是设计应当由谁来定。",
+      "action": "把双方的意见分别放在“倡导”和“反对强制推行”下面。第22章对勒·柯布西耶家具观的比较，不延伸成师承关系。",
+      "targets": [
+        "E216",
+        "E217",
+        "E218",
+        "E247"
+      ]
+    },
+    {
+      "id": "A10",
+      "location": "第23章第145页、第26章第334页与L04",
+      "question": "Finmar、Artek 和 Heal’s 都卖家具，有必要分开吗？",
+      "human": "待本人复核",
+      "sources": [
+        "C73",
+        "C79",
+        "L04"
+      ],
+      "answer": "我觉得要分开，尤其是看销量的时候。Finmar 负责把阿尔托的家具引进英国销售，Artek 除了卖家具、玻璃和纺织品，还办展览。戴维斯的论文里用到了伦敦零售商 Heal’s 的销售资料。只看这一家店，我不能说整个英国市场都一样。",
+      "action": "Finmar 和 Artek 分开建卡。Heal’s 留在论文的销售证据中，注明资料来自一家零售商，不把它算成第三家制造厂。",
+      "targets": [
+        "E249",
+        "E272",
+        "E273",
+        "E274"
+      ]
+    },
+    {
+      "id": "A11",
+      "location": "第5章第97页与第7章第178页",
+      "question": "青花瓷的产地到底应该连景德镇还是波斯？",
+      "human": "保留",
+      "sources": [
+        "C47",
+        "C50"
+      ],
+      "answer": "我会先问，地点说的是瓷器还是颜料。第5章讲在瓷器上画纹样、上釉、烧窑，提到了景德镇。第7章说蓝色颜料多来自波斯，还说景德镇是重要的制瓷地点。这样分开看，两处地名就不冲突了。",
+      "action": "景德镇连到瓷器生产，波斯连到蓝色颜料的主要来源。保留“多来自”的范围，也不据此判定图7.16中那只碗的具体窑口。",
+      "targets": [
+        "E160",
+        "E167",
+        "E168"
+      ],
+      "spot_check": {
+        "decision": "保留",
+        "statement": "景德镇与青花瓷的制作相连，波斯与蓝色颜料的主要来源相连。暂不标注某一只碗的确切窑口。",
+        "date": null,
+        "reason": null
+      }
+    },
+    {
+      "id": "A12",
+      "location": "第21章第71–72页、第36章第887页与M6、M7",
+      "question": "陶特在日本参照的台灯，是布兰德那一盏吗？",
+      "human": "待本人复核",
+      "sources": [
+        "C70",
+        "C71",
+        "C81",
+        "M6",
+        "M7"
+      ],
+      "answer": "我觉得把两盏灯的年份和署名并排放好，一下子就清楚了。第36章提到的是1924年包豪斯金属工作室的台灯，馆方列出瓦根费尔德和尤克尔。第21章图21.18的 Kandem 床头灯是1928年的，馆方列出布兰德和布雷登迪克。它们都与包豪斯有关，但作者和年代都对不上。",
+      "action": "保留陶特与前一款台灯的参照关系。Kandem 单列，教材图注与馆方的共同署名分开保存，不从工作室名称推定作者。",
+      "targets": [
+        "E240",
+        "E243",
+        "E280",
+        "E281"
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "L01",
+      "short": "1914年制造联盟论争",
+      "citation": "Van de Velde wider Muthesius. Tägliche Rundschau, 1914-07-06. Karl Ernst Osthaus-Archiv, Z 100/17.",
+      "kind": "同期报刊",
+      "url": "https://www.keom02.de/KEOM%202001/archive/dm/z100_17a.html",
+      "locator": "穆特修斯建议第1、2条及反方第1条",
+      "note": "穆特修斯把类型化和共同品位联系起来。凡·德·维尔德强调艺术家的独立性。双方争论的是形式规范的权威，不能把分歧简单概括为是否使用机器。",
+      "cases": [
+        "C62",
+        "C64",
+        "C72"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L02",
+      "short": "索耐特家具的分工",
+      "citation": "Thonet Industries. Thonet Furniture, 1830–1953. An Exhibition at the Museum of Modern Art, New York, 1953.",
+      "kind": "展览资料",
+      "url": "https://www.moma.org/documents/moma_catalogue_1722_300170768.pdf#page=6",
+      "locator": "文件第6页，Frame 15",
+      "note": "图示把木料处理、弯曲定形和椅面编织分开呈现。与教材中的拆运、组装并读，可分清工厂内部的分工和出厂后的步骤。图示没有给出某一型号的销量。",
+      "cases": [
+        "C57",
+        "C58",
+        "C59"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L03",
+      "short": "布鲁尔躺椅的改材过程",
+      "citation": "Christopher Wilk. Marcel Breuer: Furniture and Interiors. New York, The Museum of Modern Art, 1981.",
+      "kind": "研究图录",
+      "url": "https://www.moma.org/documents/moma_catalogue_1782_300296422.pdf#page=132",
+      "locator": "文件第132页，检索 plywood version",
+      "note": "图录补充了普里查德同意、格罗皮乌斯建议布鲁尔将铝制躺椅方案改为胶合板版本的经过。教材用“模型”讲试制，馆藏以实物著录，三者回答的问题不同。",
+      "cases": [
+        "C26",
+        "C27",
+        "C28"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L04",
+      "short": "阿尔托家具在英国的销售",
+      "citation": "Kevin Davies. Finmar and the Furniture of the Future: The Sale of Alvar Aalto’s Plywood Furniture in the UK, 1934–1939. Journal of Design History, 1998, 11(2), 145–156. DOI 10.1093/jdh/11.2.145.",
+      "kind": "学术论文",
+      "url": "https://architecture-history.org/library/AJ/The%20Sale%20of%20Alvar%20Aalto%27s%20Plywood%20Furniture%20in%20the%20UK%2C%201934-1939.pdf#page=7",
+      "locator": "期刊第145、151页，Heal’s 销售资料",
+      "note": "作者借伦敦零售商的销售资料观察英国顾客的选择，并讨论1938至1939年间的放缓。把Finmar、Artek和零售商分开，才能注明销售数字适用的时间和范围。",
+      "cases": [
+        "C73",
+        "C79"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L05",
+      "short": "莫里斯壁纸的设计与印制",
+      "citation": "Victoria and Albert Museum. William Morris and Wallpaper Design.",
+      "kind": "馆方专题",
+      "url": "https://www.vam.ac.uk/articles/william-morris-and-wallpaper-design",
+      "locator": "Trellis 段、手刻木版说明及 Sunflower 图注 E.513-1919",
+      "note": "花架的灵感可以追到红屋花园，馆方又介绍了手刻木版印制。设计纹样、雕版和承印属于不同任务，署名与工艺各自保留。",
+      "cases": [
+        "C55",
+        "C11",
+        "C12"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L06",
+      "short": "包豪斯的课程与工作室",
+      "citation": "Alexandra Griffith Winton. The Bauhaus, 1919–1933. Heilbrunn Timeline of Art History, The Metropolitan Museum of Art, 2007, revised 2016.",
+      "kind": "馆方专题",
+      "url": "https://www.metmuseum.org/essays/the-bauhaus-1919-1933",
+      "locator": "预备课程、家具和纺织工作室段落",
+      "note": "从课程进入工作室，再按主持人和作品核对署名。教师的个人实践与学校工作室的集体活动不能一概合并。",
+      "cases": [
+        "C68",
+        "C70",
+        "C24",
+        "C71"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L07",
+      "short": "新艺术与自然纹样",
+      "citation": "Cybele Gontar. Art Nouveau. Heilbrunn Timeline of Art History, The Metropolitan Museum of Art, 2006.",
+      "kind": "馆方专题",
+      "url": "https://www.metmuseum.org/essays/art-nouveau",
+      "locator": "开篇及谈及莫里斯和艺术与手工艺运动的段落",
+      "note": "自然形态和工艺综合提供跨门类的比较角度。莫里斯的壁纸与葛莱的玻璃都可查植物纹样，木版印制与玻璃分层各有条件。",
+      "cases": [
+        "C11",
+        "C60",
+        "C61",
+        "C14"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L08",
+      "short": "《关于它》的照片蒙太奇",
+      "citation": "The Museum of Modern Art. Aleksandr Rodchenko, Photocollage. Online exhibition, 1998.",
+      "kind": "线上展览",
+      "url": "https://www.moma.org/interactives/exhibitions/1998/rodchenko/texts/photocollage.html",
+      "locator": "Pro eto（1923）段落",
+      "note": "展览文字说明图像比例和并置如何参与诗意表达。第36章的日本作品也使用蒙太奇，两者可比较图像处理方式，暂缺直接影响的证据。",
+      "cases": [
+        "C23",
+        "C66",
+        "C82"
+      ],
+      "access": "正文选读"
+    },
+    {
+      "id": "L09",
+      "short": "弯曲木的成型分类",
+      "citation": "徐其文．弯曲木成型技术及其在家具制作中的应用研究．南通工学院学报（自然科学版），2002（3），94–96．",
+      "kind": "期刊论文",
+      "url": "https://ngzk.cbpt.cnki.net/portal/journal/portal/client/paper/174092680f3d987a3ea73f0b5cdad937",
+      "locator": "知网期刊页面，摘要",
+      "note": "摘要区分实木、多层胶合板和中密度纤维板的弯曲成型。用于提醒检索时区分材料，不据此为某件历史家具推定具体工法。",
+      "cases": [
+        "C57",
+        "C59",
+        "C33"
+      ],
+      "access": "仅摘要"
+    },
+    {
+      "id": "L10",
+      "short": "木刻出版与传播渠道",
+      "citation": "夏羿、吴畅．大众性、民族性与阶级性：近代政治宣传语境下的木刻出版实践．出版发行研究，2025（6），87–93．",
+      "kind": "期刊论文",
+      "url": "https://cbfx.cbpt.cnki.net/portal/journal/portal/client/paper/056af8f6d045f5e72782092b800e33ba",
+      "locator": "知网期刊页面，摘要",
+      "note": "摘要涉及书店、期刊和画集。可据此追问展览之外还有哪些接触木刻的途径，具体案例和论证仍待阅读全文。",
+      "cases": [
+        "C80"
+      ],
+      "access": "仅摘要"
+    }
+  ],
+  "review_scope": {
+    "method": "按易混淆问题进行文献对照，非随机抽样。核对过程及撰写分工见报告第二节。",
+    "cases": 25,
+    "chapters": 13,
+    "pages": 24,
+    "changed_cases": [
+      "C02",
+      "C24",
+      "C50",
+      "C71",
+      "C75",
+      "C79",
+      "C81"
+    ],
+    "spot_checks": [
+      "A06",
+      "A08",
+      "A11"
+    ],
+    "spot_check_method": "从12项文献对照中选3项核对。按实际勾选记录个人判断，未填的日期、理由留空。文献对照说明与个人判断分列。"
+  }
+}
